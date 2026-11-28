@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OoT Remake 100%</title>
+<meta name="description" content="Offline 100% completion tracker for The Legend of Zelda: Ocarina of Time (Nintendo Switch 2 remake).">
+<meta name="theme-color" content="#0f2018">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OoT 100%">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // Apply the saved theme before first paint (dark is the default).
+  try {
+    var s = JSON.parse(localStorage.getItem('oot-remake-100-v1') || '{}');
+    if (s.settings && s.settings.theme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+  } catch (e) {}
+</script>
+</head>
+<body>
+<header class="topbar" id="topbar">
+  <div class="topbar-row">
+    <button class="brand" id="brandBtn" type="button" aria-label="Go to overview">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">OoT <span class="brand-long">Remake </span><b>100%</b></span>
+    </button>
+    <div class="overall-pill" id="overallPill" aria-live="polite">
+      <span class="overall-num" data-progress-pct="overall">0%</span>
+      <span class="overall-bar"><span data-progress-bar="overall"></span></span>
+    </div>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to light mode">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/><path class="i-moon" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+  </div>
+  <div class="topbar-row search-row">
+    <label class="search" for="searchInput">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
+      <input id="searchInput" type="search" placeholder="Search everything…" autocomplete="off" enterkeyhint="search" aria-label="Search all checklists">
+      <button type="button" class="clear-search" id="clearSearch" aria-label="Clear search" hidden>×</button>
+    </label>
+    <button class="filter-btn" id="filterBtn" type="button" aria-expanded="false" aria-controls="filterPanel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>
+      <span>Filter</span>
+      <span class="badge" id="filterBadge" hidden>0</span>
+    </button>
+  </div>
+  <div class="filter-panel" id="filterPanel" hidden>
+    <div class="seg" role="radiogroup" aria-label="Link's age">
+      <button type="button" role="radio" data-age="all" aria-checked="true">All ages</button>
+      <button type="button" role="radio" data-age="child" aria-checked="false">Child</button>
+      <button type="button" role="radio" data-age="adult" aria-checked="false">Adult</button>
+    </div>
+    <div class="filter-row">
+      <label class="select-wrap">
+        <span class="visually-hidden">Area</span>
+        <select id="areaSelect" aria-label="Filter by area"><option value="">All areas</option></select>
+      </label>
+      <label class="switch">
+        <input type="checkbox" id="remainingToggle">
+        <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        <span>Remaining only</span>
+      </label>
+    </div>
+    <button type="button" class="link-btn" id="resetFilters">Reset filters</button>
+  </div>
+</header>
+
+<div class="banner" id="storageBanner" hidden role="alert">
+  Progress can't be saved in this browser mode (Private Browsing?). Use <b>Info → Export</b> to keep a backup.
+</div>
+
+<main id="app" tabindex="-1">
+  <p class="loading">Loading the guide…</p>
+</main>
+
+<nav class="tabbar" id="tabbar" aria-label="Sections"></nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

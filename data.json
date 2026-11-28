@@ -1,0 +1,5565 @@
+{
+ "meta": {
+  "title": "Ocarina of Time (Switch 2 remake) 100% Tracker",
+  "version": 1,
+  "dataUpdated": "2026-11-28",
+  "note": "Built for the Nov 5 2026 Nintendo Switch 2 remake only. N64/3DS locations were never used to fill gaps."
+ },
+ "sources": {
+  "respec": {
+   "name": "Respec: 100% walkthrough with all Switch 2 changes (Alex Donaldson, Nov 5 2026, updated after reader fixes)",
+   "url": "https://www.respec.net/guide/276-the-legend-zelda-ocarina-time-remake-walkthrough-100-completion-guide-with-all-switch-2-changes"
+  },
+  "gtm100": {
+   "name": "Gamertag Mythras: Remake 100% checklist (updated Nov 26 2026)",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-100-percent-checklist"
+  },
+  "gtmChanges": {
+   "name": "Gamertag Mythras: Remake collectibles changes",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-collectibles-changes"
+  },
+  "gtmGS": {
+   "name": "Gamertag Mythras: All 100 Gold Skulltulas (cross-checked Game8 / Nintendo Life / VGC)",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-gold-skulltulas"
+  },
+  "gtmHP": {
+   "name": "Gamertag Mythras: All 36 Heart Pieces (cross-checked Game8 / Nintendo Life)",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-heart-pieces"
+  },
+  "gtmSongs": {
+   "name": "Gamertag Mythras: Remake songs guide",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-songs-guide"
+  },
+  "gtmMasks": {
+   "name": "Gamertag Mythras: Remake masks guide",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-masks-guide"
+  },
+  "gtmArrows": {
+   "name": "Gamertag Mythras: Fire, Ice and Light Arrows",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-magic-arrows"
+  },
+  "gtmTrade": {
+   "name": "Gamertag Mythras: Remake trading quests",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-trading-sequences"
+  },
+  "gtmWalk": {
+   "name": "Gamertag Mythras: Remake walkthrough (story order)",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-walkthrough"
+  },
+  "gtmFairies": {
+   "name": "Gamertag Mythras: Remake Great Fairies",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-great-fairies"
+  },
+  "gtmShop": {
+   "name": "Gamertag Mythras: Remake shop prices",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-shop-prices"
+  },
+  "gtmHoFF": {
+   "name": "Gamertag Mythras: Hall of Fallen Foes",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-hall-of-fallen-foes-guide"
+  },
+  "gtmDungeons": {
+   "name": "Gamertag Mythras: Remake dungeon changes",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-dungeon-changes"
+  },
+  "gtmBoss": {
+   "name": "Gamertag Mythras: Remake boss guide",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-remake-boss-guide"
+  },
+  "gtmSwitch2": {
+   "name": "Gamertag Mythras: Switch 2 remake overview",
+   "url": "https://gamertagmythras.com/blog/zelda-ocarina-of-time/ocarina-of-time-switch-2-remake"
+  },
+  "vgcHub": {
+   "name": "VGC: OoT Remake walkthrough hub",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-complete-walkthrough-hub/"
+  },
+  "vgcGS": {
+   "name": "VGC: Gold Skulltulas and which have moved",
+   "url": "https://www.videogameschronicle.com/guide/zelda-ocarina-of-time-switch-2-all-gold-skulltula-locations-and-which-have-moved/"
+  },
+  "vgcHP": {
+   "name": "VGC: All Piece of Heart locations",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-all-piece-of-heart-locations/"
+  },
+  "vgcSongs": {
+   "name": "VGC: All songs",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-all-songs-how-to-unlock/"
+  },
+  "vgcBottles": {
+   "name": "VGC: All Empty Bottle locations",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-all-empty-bottle-locations/"
+  },
+  "vgcBags": {
+   "name": "VGC: All bag capacity upgrades",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-all-bag-inventory-upgrades/"
+  },
+  "vgcFairies": {
+   "name": "VGC: All Great Fairy Fountains",
+   "url": "https://www.videogameschronicle.com/guide/zelda-ocarina-of-time-great-fairy-fountain-locations/"
+  },
+  "vgcMasks": {
+   "name": "VGC: All masks and where to sell them",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-all-masks-buyers-locations-profit/"
+  },
+  "vgcArrows": {
+   "name": "VGC: All arrows",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-all-arrows-fire-ice-light/"
+  },
+  "vgcSoil": {
+   "name": "VGC: All Soft Soil locations",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-all-soft-soil-locations/"
+  },
+  "vgcScales": {
+   "name": "VGC: Silver and Golden Scales",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-silver-golden-scale-dive/"
+  },
+  "vgcGauntlets": {
+   "name": "VGC: Silver and Golden Gauntlets",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-silver-golden-gauntlets-guide/"
+  },
+  "vgcScarecrow": {
+   "name": "VGC: Scarecrow Song",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-scarecrow-song-explained-unlock/"
+  },
+  "vgcStage": {
+   "name": "VGC: Forest Stage rewards",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-remake-forest-stage-explained-all-rewards/"
+  },
+  "vgcBiggoron": {
+   "name": "VGC: Biggoron's Sword trade quest",
+   "url": "https://www.videogameschronicle.com/guide/zelda-oot-biggorons-sword-trade-sequence-quest/"
+  },
+  "remakeguide": {
+   "name": "remakeguide.com (last updated Nov 4 2026, pre-release; its locations follow the N64 game, so not used for locations)",
+   "url": "https://remakeguide.com/"
+  }
+ },
+ "areas": [
+  "Kokiri Forest",
+  "Lost Woods",
+  "Sacred Grove",
+  "Hyrule Field",
+  "Lon Lon Ranch",
+  "Castle Town",
+  "Hyrule Castle",
+  "Temple of Time",
+  "Kakariko Village",
+  "Kakariko Graveyard",
+  "Death Mountain Trail",
+  "Goron City",
+  "Death Mountain Crater",
+  "Zora River",
+  "Zora Domain",
+  "Zora Fountain",
+  "Lake Hylia",
+  "Gerudo Valley",
+  "Gerudo Fortress",
+  "Mirage Desert",
+  "Evil Desert Colossus",
+  "Ganondorf's Castle",
+  "Great Deku Tree",
+  "Dodongo Cavern",
+  "Lord Jabu-Jabu's Belly",
+  "Forest Temple",
+  "Fire Temple",
+  "Ice Cavern",
+  "Water Temple",
+  "Bottom of the Well",
+  "Shadow Temple",
+  "Spirit Temple",
+  "Gerudo Proving Grounds",
+  "Inside Ganondorf's Castle",
+  "Hall of Fallen Foes"
+ ],
+ "categories": [
+  {
+   "id": "walk",
+   "title": "Walkthrough",
+   "short": "Story",
+   "icon": "📜",
+   "intro": "Story order for a 100% run, dungeon by dungeon, with the collectibles to grab on the way. Ticking a collectible here ticks it everywhere.",
+   "src": [
+    "respec",
+    "gtmWalk",
+    "gtmDungeons",
+    "gtmBoss"
+   ],
+   "walk": [
+    {
+     "id": "wt-01",
+     "name": "Kokiri Forest",
+     "area": "Kokiri Forest",
+     "age": "child",
+     "how": "Talk to Saria, grab the sword from the south-west crawlspace, collect 40 Rupees (Mido's house chests, rocks, grass) and buy the Deku Shield. Show Mido both to reach the Deku Tree.",
+     "gets": [
+      "Kokiri Sword",
+      "Deku Shield"
+     ],
+     "collect": [
+      "eq-kokiri-sword",
+      "eq-deku-shield",
+      "it-sticks"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-02",
+     "name": "Great Deku Tree",
+     "area": "Great Deku Tree",
+     "age": "child",
+     "how": "Map, Slingshot, Compass and Deku Nuts on the upper floors, then break the web in the floor to reach the basement and the boss.",
+     "gets": [
+      "Fairy Slingshot",
+      "Deku Nuts",
+      "Heart Container",
+      "Kokiri Emerald"
+     ],
+     "collect": [
+      "it-slingshot",
+      "it-nuts",
+      "gs-dt-1",
+      "gs-dt-2",
+      "gs-dt-3",
+      "gs-dt-4",
+      "hc-gohma",
+      "qs-emerald"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Basement: press the switch to light the torch, carry a lit Deku Stick to burn the webs. Dive to the underwater switch to lower the water. Push the block to bring fire up to the floor web. Scrubs before the boss: Middle → Right → Left (2-3-1). Gohma: stun the eye with the Slingshot or a Deku Nut, then slash. She covers her eye with her arms when immune."
+    },
+    {
+     "id": "wt-03",
+     "name": "Leaving the forest & Castle Town",
+     "area": "Castle Town",
+     "age": "child",
+     "how": "Saria gives you the ocarina at the exit. In Castle Town: guard-house crate spider, a perfect 10/10 at the shooting gallery, and the new bottle from the Potion Shop's bug.",
+     "gets": [
+      "Fairy Ocarina",
+      "Bottle #1",
+      "Bigger Deku Seed Bag"
+     ],
+     "collect": [
+      "it-fairy-ocarina",
+      "gs-ct-1",
+      "up-seed-1",
+      "bt-potion"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-04",
+     "name": "Hyrule Castle",
+     "area": "Hyrule Castle",
+     "age": "child",
+     "how": "Get the Weird Egg from Malon, sneak in (if caught you just get walked out), wake Talon with the hatched Cucco, push his boxes to reach the water-hole, sneak to Zelda.",
+     "gets": [
+      "Weird Egg",
+      "Zelda's Letter",
+      "Zelda's Lullaby"
+     ],
+     "collect": [
+      "tr-egg",
+      "tr-cucco",
+      "tr-letter",
+      "song-lullaby"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk",
+      "gtmDungeons"
+     ]
+    },
+    {
+     "id": "wt-05",
+     "name": "Lon Lon Ranch",
+     "area": "Lon Lon Ranch",
+     "age": "child",
+     "how": "Super Cucco game for a bottle, Epona's Song from Malon, the silo Heart Piece, and the tree spider.",
+     "gets": [
+      "Bottle #2",
+      "Epona's Song"
+     ],
+     "collect": [
+      "bt-cucco",
+      "song-epona",
+      "hp-llr",
+      "gs-llr-1"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-06",
+     "name": "Kakariko Village",
+     "area": "Kakariko Village",
+     "age": "child",
+     "how": "At night grab the village spiders. Return the Cucco Lady's seven Cuccos and use one to glide to the rooftop man.",
+     "gets": [
+      "Bottle #3"
+     ],
+     "collect": [
+      "gs-kak-1",
+      "gs-kak-2",
+      "gs-kak-3",
+      "gs-kak-4",
+      "gs-kak-5",
+      "bt-kakariko",
+      "hp-kak-roofman"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-07",
+     "name": "Kakariko Graveyard",
+     "area": "Kakariko Graveyard",
+     "age": "child",
+     "how": "At night: Dampé's dig, the Royal Tomb, the free Hylian Shield, the right-hand grave grotto and the soil spider.",
+     "gets": [
+      "Sun's Song",
+      "Hylian Shield"
+     ],
+     "collect": [
+      "hp-gy-dig",
+      "song-sun",
+      "eq-hylian-shield",
+      "hp-gy-grave",
+      "gs-gy-1"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Royal Tomb: stand on the Triforce mark in front of the big tomb and play Zelda's Lullaby; you can run past the zombies to the song. Shield grave: second grave on the right of the path (facing the tomb), pull it from behind, play the Sun's Song to freeze the ReDead."
+    },
+    {
+     "id": "wt-08",
+     "name": "Death Mountain Trail & Goron City",
+     "area": "Goron City",
+     "age": "child",
+     "how": "Cash in 10 tokens for the Adult's Wallet. Show the letter at the gate and climb. In Goron City play Zelda's Lullaby at Darunia's door, light the vase torches, and blow open the shortcut to the Lost Woods with bomb flowers.",
+     "gets": [
+      "Adult's Wallet"
+     ],
+     "collect": [
+      "up-wallet-1",
+      "tr-guard"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-09",
+     "name": "Lost Woods & Sacred Grove",
+     "area": "Lost Woods",
+     "age": "child",
+     "how": "Kokiri night spider, the target-practice seed bag, both Skull Kid hearts, Saria's Song, the bridge-room soil spider and the Deku Stick bag.",
+     "gets": [
+      "Saria's Song",
+      "Biggest Deku Seed Bag",
+      "Bigger Deku Stick Bag"
+     ],
+     "collect": [
+      "gs-kf-2",
+      "up-seed-2",
+      "hp-lw-skullkids",
+      "song-saria",
+      "hp-lw-saria",
+      "gs-lw-1",
+      "up-stick-1"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Route to the Sacred Grove: Right, Left, Right, Left, Straight, Left, Right. Green music notes now show the correct tunnel."
+    },
+    {
+     "id": "wt-10",
+     "name": "Goron Bracelet",
+     "area": "Goron City",
+     "age": "child",
+     "how": "Play Saria's Song for Darunia, then throw a bomb flower over the fence to open Dodongo Cavern. Bug the soil at the entrance.",
+     "gets": [
+      "Goron Bracelet"
+     ],
+     "collect": [
+      "up-bracelet",
+      "gs-dmt-1"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-11",
+     "name": "Dodongo Cavern",
+     "area": "Dodongo Cavern",
+     "age": "child",
+     "how": "Wear the Hylian Shield (fire burns the Deku Shield). Map, Compass, then the Bomb Bag; open the giant skull's eyes with bombs.",
+     "gets": [
+      "Bomb Bag",
+      "Heart Container",
+      "Goron Ruby"
+     ],
+     "collect": [
+      "it-bombs",
+      "gs-dc-1",
+      "gs-dc-2",
+      "gs-dc-3",
+      "gs-dc-4",
+      "hc-kingdodongo",
+      "qs-ruby"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Drop bombs into the skull's eye sockets from the holes in the bridge. Block puzzle: use one block as a foothold to push the other down, then into the gap. King Dodongo: throw a bomb into his mouth while he inhales, then slash; he now summons Baby Dodongos after rolling."
+    },
+    {
+     "id": "wt-12",
+     "name": "Bomb mop-up",
+     "area": "Death Mountain Trail",
+     "age": "child",
+     "how": "Bombable trail spider, Goron City maze crate, stop the rolling Goron, bomb the spinning vase, Din's Fire at the summit, crater crate, owl ride to the rooftop piece. Then 20 tokens for the Echo Gem, borrow the Keaton Mask, Bombchu Bowling, Richard the dog and the castle Great Fairy.",
+     "gets": [
+      "Bigger & Biggest Bomb Bag",
+      "Din's Fire",
+      "Spin upgrade",
+      "Echo Gem",
+      "Keaton Mask sale"
+     ],
+     "collect": [
+      "gs-dmt-2",
+      "gs-gor-1",
+      "up-bomb-1",
+      "hp-gor-vase",
+      "mg-meter",
+      "mg-dinsfire",
+      "gs-dmc-1",
+      "hp-kak-owlroof",
+      "sk-20",
+      "tr-keaton",
+      "hp-ct-bowling",
+      "up-bomb-2",
+      "hp-ct-dog",
+      "mg-spin"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-13",
+     "name": "Zora River & Zora Domain",
+     "area": "Zora River",
+     "age": "child",
+     "how": "Buy beans (keep coming back until all 10 are bought), bug + plant the seller's soil, two Cucco-glide hearts, the river spider, the torch heart, and the Silver Scale from the diving game.",
+     "gets": [
+      "Magic Beans",
+      "Silver Scale"
+     ],
+     "collect": [
+      "it-beans",
+      "gs-zr-1",
+      "bean-zr",
+      "hp-zr-pillar",
+      "hp-zr-ledge",
+      "gs-zr-2",
+      "hp-zd-torches",
+      "up-silver-scale"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-14",
+     "name": "Lake Hylia (child)",
+     "area": "Lake Hylia",
+     "age": "child",
+     "how": "Dive through the Zora Domain tunnel. Ruto's bottle is right in front of you. Lab soil spider + bean, the child fishing heart, and compose your Scarecrow Song.",
+     "gets": [
+      "Bottle #4 (Ruto's Letter)"
+     ],
+     "collect": [
+      "bt-ruto",
+      "gs-lh-1",
+      "bean-lh",
+      "hp-lh-fish"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-15",
+     "name": "Zora Fountain",
+     "area": "Zora Fountain",
+     "age": "child",
+     "how": "Show King Zora the letter, bottle a fish, get the tree spider and Farore's Wind, then feed Jabu-Jabu the fish.",
+     "gets": [
+      "Farore's Wind"
+     ],
+     "collect": [
+      "gs-zf-1",
+      "mg-farore"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-16",
+     "name": "Lord Jabu-Jabu's Belly",
+     "area": "Lord Jabu-Jabu's Belly",
+     "age": "child",
+     "how": "Carry Ruto through. Toss her onto switches, get the Boomerang and clear the tentacle rooms.",
+     "gets": [
+      "Boomerang",
+      "Heart Container",
+      "Zora Sapphire"
+     ],
+     "collect": [
+      "it-boomerang",
+      "gs-jj-1",
+      "gs-jj-2",
+      "gs-jj-3",
+      "gs-jj-4",
+      "hc-barinade",
+      "qs-sapphire"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Leave Ruto on the big floor switch to open doors. Freeze the electric platforms with the Boomerang. Use the stone cube on the last switch. Barinade: Boomerang the tentacles off, kill the jellyfish, then stun the core with the Boomerang and slash."
+    },
+    {
+     "id": "wt-17",
+     "name": "After Jabu-Jabu: big mop-up",
+     "area": "Hyrule Field",
+     "age": "child",
+     "how": "Boomerang night spiders around the lake, ranch and graveyard; grab the Ocarina of Time at the castle moat (don't enter Castle Town yet); 30 tokens for the Giant's Wallet; plant beans everywhere; Gerudo Valley spiders and two Cucco hearts.",
+     "gets": [
+      "Ocarina of Time",
+      "Song of Time",
+      "Giant's Wallet",
+      "Bigger Deku Nut Bag"
+     ],
+     "collect": [
+      "gs-zf-2",
+      "gs-lh-2",
+      "gs-lh-3",
+      "it-ocarina-time",
+      "song-time",
+      "gs-llr-2",
+      "gs-llr-3",
+      "bean-gy",
+      "gs-gy-2",
+      "up-wallet-2",
+      "bean-dmt",
+      "gs-hf-1",
+      "gs-kf-1",
+      "bean-kf",
+      "up-nut-1",
+      "bean-lw1",
+      "gs-lw-2",
+      "bean-lw2",
+      "gs-gv-1",
+      "hp-gv-chest",
+      "gs-gv-2",
+      "bean-gv",
+      "hp-gv-waterfall"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-18",
+     "name": "Happy Mask Shop quest",
+     "area": "Castle Town",
+     "age": "child",
+     "how": "Skull Mask → Forest Stage + Skull Kid, Spooky Mask → graveyard boy, Bunny Hood → Running Man, then the Mask of Truth and the Forest Stage again.",
+     "gets": [
+      "Biggest Deku Stick & Nut Bags",
+      "Mask of Truth"
+     ],
+     "collect": [
+      "tr-skull",
+      "up-stick-2",
+      "tr-spooky",
+      "sk-40",
+      "tr-bunny",
+      "tr-truth",
+      "tr-goron-mask",
+      "tr-zora-mask",
+      "tr-gerudo-mask",
+      "up-nut-2"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk",
+      "gtmMasks",
+      "vgcMasks"
+     ]
+    },
+    {
+     "id": "wt-19",
+     "name": "The Door of Time",
+     "area": "Temple of Time",
+     "age": "child",
+     "how": "Play the Song of Time at the altar and take the Master Sword.",
+     "gets": [
+      "Master Sword"
+     ],
+     "collect": [
+      "eq-master-sword"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-20",
+     "name": "A horse and a hook",
+     "area": "Kakariko Village",
+     "age": "adult",
+     "how": "Win Epona, start the adult trade, ride the graveyard bean, win the Hookshot from Dampé, windmill heart + Song of Storms, beat the race again, Impa's-roof spider, lock in the Scarecrow Song, lab roof heart.",
+     "gets": [
+      "Epona",
+      "Hookshot",
+      "Song of Storms",
+      "Scarecrow Song"
+     ],
+     "collect": [
+      "sq-epona",
+      "tr-a-egg",
+      "tr-a-cucco",
+      "tr-a-cojiro",
+      "hp-gy-bean",
+      "it-hookshot",
+      "hp-kak-windmill",
+      "song-storms",
+      "hp-gy-race",
+      "gs-kak-6",
+      "song-scarecrow",
+      "hp-lh-labroof",
+      "sq-cow"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-21",
+     "name": "Back to the forest",
+     "area": "Sacred Grove",
+     "age": "adult",
+     "how": "Kokiri night spider, play Saria's Song for Mido (new scene), bean-ride spider, Sacred Grove spider, Minuet.",
+     "gets": [
+      "Minuet of the Forest"
+     ],
+     "collect": [
+      "gs-kf-3",
+      "gs-lw-3",
+      "gs-sg-1",
+      "song-minuet"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-22",
+     "name": "Forest Temple",
+     "area": "Forest Temple",
+     "age": "adult",
+     "how": "Chase the four Poe sisters through the twisting corridors.",
+     "gets": [
+      "Fairy Bow",
+      "Heart Container",
+      "Forest Medallion"
+     ],
+     "collect": [
+      "it-bow",
+      "gs-ft-1",
+      "gs-ft-2",
+      "gs-ft-3",
+      "gs-ft-4",
+      "gs-ft-5",
+      "hc-phantom",
+      "qs-forest"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Play the Song of Time at the blue block in the lobby. Shoot the eye switch above the twisted-corridor door to untwist it (Boss Key), shoot it again later to re-twist. Shoot an arrow through a lit torch to melt ice on eye switches. Each Poe hides in paintings: shoot the painting, then fight. Meg: pick the copy that doesn't match (new tells). Phantom Ganon: arrows at the real rider, then rally the energy balls; the Hookshot now grabs him when he's vulnerable."
+    },
+    {
+     "id": "wt-23",
+     "name": "Big Poe hunt",
+     "area": "Hyrule Field",
+     "age": "adult",
+     "how": "Ride laps of the field jumping the purple-glowing spots. Five Poes buys the last bottle; all ten pays 200.",
+     "gets": [
+      "Bottle #5"
+     ],
+     "collect": [
+      "poe-1",
+      "poe-2",
+      "poe-3",
+      "poe-4",
+      "poe-5",
+      "poe-6",
+      "poe-7",
+      "poe-8",
+      "poe-9",
+      "poe-10",
+      "bt-poe",
+      "sq-poe-gold"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk",
+      "vgcBottles"
+     ]
+    },
+    {
+     "id": "wt-24",
+     "name": "Prelude, Bolero & Death Mountain",
+     "area": "Death Mountain Crater",
+     "age": "adult",
+     "how": "Prelude from Sheik, Kakariko gallery quiver, Dodongo bean heart and Pierre spider, Giant's Knife, Goron City spider, Goron Tunic, Bolero.",
+     "gets": [
+      "Prelude of Light",
+      "Bigger Quiver",
+      "Goron Tunic",
+      "Bolero of Fire"
+     ],
+     "collect": [
+      "song-prelude",
+      "up-quiver-1",
+      "hp-dmt-bean",
+      "gs-dc-5",
+      "eq-giants-knife",
+      "gs-gor-2",
+      "eq-goron-tunic",
+      "song-bolero"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-25",
+     "name": "Fire Temple",
+     "area": "Fire Temple",
+     "age": "adult",
+     "how": "Free the caged Gorons for keys, climb the tower, get the Hammer.",
+     "gets": [
+      "Megaton Hammer",
+      "Heart Container",
+      "Fire Medallion"
+     ],
+     "collect": [
+      "it-hammer",
+      "gs-fire-1",
+      "gs-fire-2",
+      "gs-fire-3",
+      "gs-fire-4",
+      "gs-fire-5",
+      "hc-volvagia",
+      "qs-fire"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Stand on the lava platform by the high ledge: it rises. Cover the fire grate with the pushed block to ride it up. Flare Dancer: pull its core out with the Hookshot. Volvagia: hammer its head when it pops out of a hole, then slash. Ice Arrows (if you have them) freeze its head."
+    },
+    {
+     "id": "wt-26",
+     "name": "After the Fire Temple",
+     "area": "Death Mountain Crater",
+     "age": "adult",
+     "how": "Doubled Magic fairy, crater grate heart, two hammer-rock spiders, 50-token heart, then a child trip to the crater soil (Bolero) and back to ride the bean. Zora River and Domain adult spiders, iceberg heart.",
+     "gets": [
+      "Doubled Magic"
+     ],
+     "collect": [
+      "mg-double",
+      "hp-dmc-grate",
+      "gs-dmt-3",
+      "gs-dmt-4",
+      "hp-kak-50",
+      "gs-dmc-2",
+      "bean-dmc",
+      "hp-dmc-bean",
+      "gs-zr-4",
+      "gs-zr-3",
+      "gs-zd-1",
+      "hp-zf-iceberg"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-27",
+     "name": "Ice Cavern",
+     "area": "Ice Cavern",
+     "age": "adult",
+     "how": "Collect silver gems around the spinning blade, bottle Blue Fire, melt red ice.",
+     "gets": [
+      "Iron Boots",
+      "Serenade of Water"
+     ],
+     "collect": [
+      "gs-ic-1",
+      "gs-ic-2",
+      "gs-ic-3",
+      "eq-iron-boots",
+      "song-serenade"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Sliding block room: you'll need to push the block off the edge a few times (it respawns) to reach every gem. Afterwards, play the Song of Time on the north ledge for a bridge to a chest."
+    },
+    {
+     "id": "wt-28",
+     "name": "Before the Water Temple",
+     "area": "Zora Fountain",
+     "age": "adult",
+     "how": "Iron Boots to the bottom of the fountain for a heart. Thaw King Zora with Blue Fire for the Zora Tunic. Warp to the lake.",
+     "gets": [
+      "Zora Tunic"
+     ],
+     "collect": [
+      "hp-zf-bottom",
+      "eq-zora-tunic"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-29",
+     "name": "Water Temple",
+     "area": "Water Temple",
+     "age": "adult",
+     "how": "Play Zelda's Lullaby at the three Triforce plinths to set the water level (blue low, green middle, red high). Only four Small Keys now.",
+     "gets": [
+      "Longshot",
+      "Heart Container",
+      "Water Medallion"
+     ],
+     "collect": [
+      "it-longshot",
+      "gs-wt-1",
+      "gs-wt-2",
+      "gs-wt-3",
+      "gs-wt-4",
+      "gs-wt-5",
+      "hc-morpha",
+      "qs-water"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk",
+      "gtmDungeons"
+     ],
+     "spoiler": "Dark Link: he's opaque and attacks from the start; Din's Fire only stuns him now. Let him attack first, then counter. Morpha: Longshot the nucleus out of the water tentacle, then slash. Platforms are level with the water now."
+    },
+    {
+     "id": "wt-30",
+     "name": "After the Water Temple",
+     "area": "Lake Hylia",
+     "age": "adult",
+     "how": "Tree spider, shoot the sunrise for Fire Arrows, Golden Scale at the pond, lab tank spider and dive heart, then Kakariko for the Nocturne.",
+     "gets": [
+      "Fire Arrows",
+      "Golden Scale",
+      "Nocturne of Shadow"
+     ],
+     "collect": [
+      "gs-lh-4",
+      "it-fire-arrows",
+      "up-golden-scale",
+      "gs-lh-5",
+      "hp-lh-dive",
+      "song-nocturne"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-31",
+     "name": "Biggoron Sword",
+     "area": "Death Mountain Trail",
+     "age": "adult",
+     "how": "Run the timed trades: mushroom (4:00), frog (2:30), eye drops (3:30). No warp songs.",
+     "gets": [
+      "Biggoron Sword"
+     ],
+     "collect": [
+      "tr-a-mushroom",
+      "tr-a-poultice",
+      "tr-a-saw",
+      "tr-a-broken",
+      "tr-a-prescription",
+      "tr-a-frog",
+      "tr-a-drops",
+      "tr-a-receipt",
+      "eq-biggoron"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk",
+      "gtmTrade",
+      "vgcBiggoron"
+     ]
+    },
+    {
+     "id": "wt-32",
+     "name": "Child mop-up",
+     "area": "Hyrule Castle",
+     "age": "child",
+     "how": "Castle tree spider at night, Song of Storms grotto spider, both frog hearts, then teach the windmill man the Song of Storms to drain the well.",
+     "gets": [],
+     "collect": [
+      "gs-hc-1",
+      "gs-hc-2",
+      "hp-zr-frogs-storms",
+      "hp-zr-frogs-game"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-33",
+     "name": "Bottom of the Well",
+     "area": "Bottom of the Well",
+     "age": "child",
+     "how": "Walk through fake walls; the Sun's Song freezes ReDeads. The Lenses of Truth come from the Dead Hand.",
+     "gets": [
+      "Lenses of Truth"
+     ],
+     "collect": [
+      "it-lens",
+      "gs-botw-1",
+      "gs-botw-2",
+      "gs-botw-3"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Play Zelda's Lullaby at the north Triforce mark to drain the water. Dead Hand: destroy all the hands to make it surface (they respawn), hit its head, back away."
+    },
+    {
+     "id": "wt-34",
+     "name": "The Treasure Chest Shop",
+     "area": "Castle Town",
+     "age": "child",
+     "how": "At night use the Lenses to win the alley game.",
+     "gets": [],
+     "collect": [
+      "hp-ct-chest"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-35",
+     "name": "Shadow Temple",
+     "area": "Shadow Temple",
+     "age": "adult",
+     "how": "Light the entrance torches with Din's Fire. Toggle the Lenses constantly.",
+     "gets": [
+      "Hover Boots",
+      "Heart Container",
+      "Shadow Medallion"
+     ],
+     "collect": [
+      "eq-hover-boots",
+      "gs-st-1",
+      "gs-st-2",
+      "gs-st-3",
+      "gs-st-4",
+      "gs-st-5",
+      "hc-bongo",
+      "qs-shadow"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Bird statue room: use the Lenses to find the real skull and point the beak at it. Use Iron Boots in the fan corridor. Play Zelda's Lullaby on the ferry. Bongo Bongo: disable both hands (Fire or Ice Arrows work), hit the eye with the Longshot/arrows (see it with the Lenses), then slash. Hover Boots stop the drum bouncing you."
+    },
+    {
+     "id": "wt-36",
+     "name": "Gerudo Valley & Fortress",
+     "area": "Gerudo Fortress",
+     "age": "adult",
+     "how": "Two valley night spiders, get caught and Longshot out, free the four carpenters (arrows stun guards), roof heart, Horseback Archery heart + quiver, archery spider.",
+     "gets": [
+      "Gerudo Pass",
+      "Biggest Quiver"
+     ],
+     "collect": [
+      "gs-gv-4",
+      "gs-gv-3",
+      "gs-gf-1",
+      "qs-gerudo-pass",
+      "hp-gf-roof",
+      "hp-gf-archery",
+      "up-quiver-2",
+      "gs-gf-2"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-37",
+     "name": "Mirage Desert & Colossus",
+     "area": "Evil Desert Colossus",
+     "age": "adult",
+     "how": "Hookshot over the quicksand, follow the flags; use the Lenses to follow the Poe guide. Nayru's Love fairy, north spider, Requiem; then return as a child for the soil spider and bean.",
+     "gets": [
+      "Nayru's Love",
+      "Requiem of Spirit"
+     ],
+     "collect": [
+      "gs-md-1",
+      "mg-nayru",
+      "gs-edc-3",
+      "song-requiem",
+      "gs-edc-1",
+      "bean-edc"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-38",
+     "name": "Spirit Temple",
+     "area": "Spirit Temple",
+     "age": "both",
+     "how": "Child half first (Silver Gauntlets), then return as an adult.",
+     "gets": [
+      "Silver Gauntlets",
+      "Mirror Shield",
+      "Heart Container",
+      "Spirit Medallion"
+     ],
+     "collect": [
+      "gs-spt-1",
+      "gs-spt-2",
+      "gs-spt-3",
+      "up-silver-gauntlets",
+      "it-bombchus",
+      "gs-edc-2",
+      "hp-edc-bean",
+      "gs-spt-4",
+      "gs-spt-5",
+      "eq-mirror-shield",
+      "hc-twinrova",
+      "qs-spirit"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Child Iron Knuckle: keep your distance and spam Bombchus (about 15). Adult: push the sun block into the light, reflect sunlight onto sun symbols with the Mirror Shield. Twinrova: reflect one sister's magic at the other; then absorb three blasts of one element with the Mirror Shield and fire it back."
+    },
+    {
+     "id": "wt-39",
+     "name": "Final mop-up",
+     "area": "Hyrule Field",
+     "age": "adult",
+     "how": "Light Arrows at the Temple of Time, castle-grounds spider, Gerudo Proving Grounds, the moved Hyrule Field chest heart, both field grottos, the Zora silver-rock spider, 100 tokens, the password Scrub and the Crater Scrub, and the Hall of Fallen Foes.",
+     "gets": [
+      "Light Arrows",
+      "Ice Arrows"
+     ],
+     "collect": [
+      "it-light-arrows",
+      "gs-gc-1",
+      "sq-proving",
+      "it-ice-arrows",
+      "hp-hf-chest",
+      "gs-hf-3",
+      "gs-hf-2",
+      "gs-zf-3",
+      "sk-100",
+      "hp-hf-scrub",
+      "hp-dmc-scrub",
+      "hoff-stones",
+      "hoff-sages",
+      "hoff-hero"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ]
+    },
+    {
+     "id": "wt-40",
+     "name": "Ganondorf's Castle",
+     "area": "Inside Ganondorf's Castle",
+     "age": "adult",
+     "how": "Six trial rooms, each ending with a Light Arrow into a barrier. The Shadow trial holds the Golden Gauntlets: step out and lift the gold pillar for the last Great Fairy before the finale.",
+     "gets": [
+      "Golden Gauntlets",
+      "Halved Damage"
+     ],
+     "collect": [
+      "up-golden-gauntlets",
+      "mg-halved"
+     ],
+     "status": "verified",
+     "src": [
+      "respec",
+      "gtmWalk"
+     ],
+     "spoiler": "Ganondorf: hit him with a Light Arrow, rally his energy balls like Phantom Ganon, slash when he falls. Ganon: hit the tail first; when you lose the sword, the Biggoron Sword or Megaton Hammer works; finish with Light Arrows to the third eye."
+    }
+   ]
+  },
+  {
+   "id": "gs",
+   "title": "Gold Skulltulas",
+   "short": "Skulltulas",
+   "icon": "🕷️",
+   "intro": "100 total: 56 overworld, 44 in dungeons. Every spot is confirmed by Respec's walkthrough and Gamertag Mythras's list (itself built only from spots where at least two of Game8, Nintendo Life and VGC agree).",
+   "src": [
+    "respec",
+    "gtmGS",
+    "vgcGS",
+    "gtm100"
+   ],
+   "groups": [
+    {
+     "id": "gs-g1",
+     "title": "Kokiri Forest",
+     "entries": [
+      {
+       "id": "gs-kf-1",
+       "name": "Soft soil behind the Kokiri Shop",
+       "area": "Kokiri Forest",
+       "age": "child",
+       "how": "Release a bottled bug on the soft soil behind the shop and kill the spider that crawls out. Plant a Magic Bean here afterwards.",
+       "needs": "Bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-kf-2",
+       "name": "Back wall of the Know-It-All Brothers' house",
+       "area": "Kokiri Forest",
+       "age": "child",
+       "how": "West side of the village, on the back wall of the house.",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-kf-3",
+       "name": "High up behind the House of the Twins",
+       "area": "Kokiri Forest",
+       "age": "adult",
+       "how": "Southeast corner of the village. Hookshot it off the back wall.",
+       "needs": "Hookshot",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g2",
+     "title": "Lost Woods & Sacred Grove",
+     "entries": [
+      {
+       "id": "gs-lw-1",
+       "name": "Soft soil: left, then left again",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "From the Kokiri entrance turn left (Skull Kid), then take the other exit to the bridge room. Bug the soft soil, then plant a bean.",
+       "needs": "Bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-lw-2",
+       "name": "Soft soil in the Business Scrub clearing",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Right, left, right, left, left from the entrance: the meadow with the Forest Stage grotto. Bug the soft soil, then plant a bean.",
+       "needs": "Bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-lw-3",
+       "name": "Magic Bean ride from the scrub clearing",
+       "area": "Lost Woods",
+       "age": "adult",
+       "how": "Ride the bean plant you planted in the scrub-clearing soil up to a ledge with the spider.",
+       "needs": "Magic Bean planted as a child",
+       "status": "verified",
+       "conflict": "Game8 marks this one night-only; Respec and the others don't. Go at night to be safe.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-sg-1",
+       "name": "Sacred Grove: wall near the temple stairs",
+       "area": "Sacred Grove",
+       "age": "adult",
+       "how": "On the upper level of the maze, high on the east (right-hand) wall near the Forest Temple stairs. Reach the upper level by the ladder before the stairs.",
+       "needs": "Hookshot",
+       "time": "night",
+       "status": "verified",
+       "conflict": "Respec says 'halfway through the maze, up on the wall on the right'. Game8/Nintendo Life/VGC say upper level near the temple stairs. Same wall, different wording.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g3",
+     "title": "Hyrule Field",
+     "entries": [
+      {
+       "id": "gs-hf-1",
+       "name": "Lone tree by the Kokiri Forest exit",
+       "area": "Hyrule Field",
+       "age": "child",
+       "how": "The single tree just outside the forest exit, near where the small stream crosses the path. Roll into it.",
+       "time": "night",
+       "status": "verified",
+       "conflict": "Only Respec says night-only; Game8/Nintendo Life/VGC don't. Doing it at night covers both.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-hf-2",
+       "name": "Bombable grotto in the southern woods",
+       "area": "Hyrule Field",
+       "age": "child",
+       "how": "In the patch of woods between Lon Lon Ranch and the Lake Hylia road, bomb the cracked ground. Beat the Skulltula inside; the token is on the wall.",
+       "needs": "Bombs (Boomerang helps with the token)",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-hf-3",
+       "name": "Southeast marsh grotto: visit as child, then adult",
+       "area": "Hyrule Field",
+       "age": "both",
+       "how": "Bomb into the grotto in the marshy southeast of the field. Kill the normal Skulltula as a child, then come back as an adult: the Gold one is in a crate.",
+       "needs": "Bombs; both ages",
+       "status": "verified",
+       "conflict": "Respec's reader comments confirm: if you go as an adult first, the crate is empty.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g4",
+     "title": "Castle Town, Hyrule Castle & Ganondorf's Castle",
+     "entries": [
+      {
+       "id": "gs-ct-1",
+       "name": "Crate in the guard house by the gate",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "Through the door on your right just after the drawbridge. Roll into the wobbling crate.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-hc-1",
+       "name": "Tree by the vine-covered wall",
+       "area": "Hyrule Castle",
+       "age": "child",
+       "how": "On the castle path, the tree behind the wall right of the climbable vines. Roll into it.",
+       "time": "night",
+       "status": "verified",
+       "conflict": "Respec and VGC say night; Game8 and Nintendo Life don't mark a time.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-hc-2",
+       "name": "Song of Storms grotto near Talon's nap spot",
+       "area": "Hyrule Castle",
+       "age": "child",
+       "how": "Play the Song of Storms by the pinwheel plant under the tree near where Talon slept. The spider is inside.",
+       "needs": "Song of Storms",
+       "status": "verified",
+       "conflict": "Game8 mentions bombing a wall inside the grotto.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-gc-1",
+       "name": "Ruined stone arch outside Ganondorf's Castle",
+       "area": "Ganondorf's Castle",
+       "age": "adult",
+       "how": "On the side of the collapsed arch/building east of the path to the castle.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "conflict": "Nintendo Life marks it night-only; the others don't.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g5",
+     "title": "Lon Lon Ranch",
+     "entries": [
+      {
+       "id": "gs-llr-1",
+       "name": "Thin tree behind the left-hand buildings",
+       "area": "Lon Lon Ranch",
+       "age": "child",
+       "how": "Go right/behind the Cucco-game building on your left as you enter; roll into the thin tree.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-llr-2",
+       "name": "Window of the house on the left",
+       "area": "Lon Lon Ranch",
+       "age": "child",
+       "how": "On the wall of the ranch house as you enter.",
+       "needs": "Boomerang (or adult Hookshot)",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-llr-3",
+       "name": "Inside the tall storage building at the back",
+       "area": "Lon Lon Ranch",
+       "age": "child",
+       "how": "High on the wall inside the silo where you found the ranch's Piece of Heart.",
+       "needs": "Boomerang",
+       "time": "night",
+       "status": "verified",
+       "conflict": "VGC describes a ruined building in the northeast corner instead; Respec, Game8 and Nintendo Life say the storage silo.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g6",
+     "title": "Kakariko Village & Graveyard",
+     "entries": [
+      {
+       "id": "gs-kak-1",
+       "name": "Lone tree near the village entrance",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "Roll into the tree.",
+       "time": "night",
+       "status": "verified",
+       "conflict": "Respec says the tree 'in the middle of town'; Nintendo Life alone says night-only.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-kak-2",
+       "name": "Building site scaffolding",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "Climb the scaffold at the construction site in the middle of the village.",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-kak-3",
+       "name": "Wall of the House of Skulltula",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "Next to the door of the House Covered in Cobwebs.",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-kak-4",
+       "name": "Watchtower ladder",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "Shoot it off the watchtower ladder, then grab the token.",
+       "needs": "Slingshot (VGC: Boomerang)",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-kak-5",
+       "name": "House by the Death Mountain gate",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "On the back wall of the northern house next to the Death Mountain Trail gate.",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-kak-6",
+       "name": "Impa's House roof",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "Hookshot up the vines beside Impa's House (the southern house), get on the roof and look behind it.",
+       "needs": "Hookshot",
+       "time": "night",
+       "status": "verified",
+       "conflict": "VGC's Kakariko page skips this adult spider; Respec, Game8 and Nintendo Life list it.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-gy-1",
+       "name": "Graveyard soft soil",
+       "area": "Kakariko Graveyard",
+       "age": "child",
+       "how": "Upper-left area near the tree. Bug the soil, then plant a bean.",
+       "needs": "Bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-gy-2",
+       "name": "Behind Dampé's hut",
+       "area": "Kakariko Graveyard",
+       "age": "child",
+       "how": "On the wall behind the hut.",
+       "needs": "Boomerang (or Hookshot)",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g7",
+     "title": "Death Mountain Trail, Goron City & Crater",
+     "entries": [
+      {
+       "id": "gs-dmt-1",
+       "name": "Soft soil at Dodongo Cavern's entrance",
+       "area": "Death Mountain Trail",
+       "age": "child",
+       "how": "Once the boulder is blown open, bug the soil in the cave mouth. Plant a bean.",
+       "needs": "Bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-dmt-2",
+       "name": "Cracked wall near the Kakariko end",
+       "area": "Death Mountain Trail",
+       "age": "either",
+       "how": "Bomb the cracked wall on the trail and step inside.",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dmt-3",
+       "name": "Dark boulder near the summit",
+       "area": "Death Mountain Trail",
+       "age": "adult",
+       "how": "Smash the dark rocks on the path down from the crater entrance.",
+       "needs": "Megaton Hammer",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dmt-4",
+       "name": "Dark boulder outside Goron City",
+       "area": "Death Mountain Trail",
+       "age": "adult",
+       "how": "Smash the rock near the Goron City entrance.",
+       "needs": "Megaton Hammer",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-gor-1",
+       "name": "Crate in the boulder maze",
+       "area": "Goron City",
+       "age": "child",
+       "how": "Top tier, west side: bomb through the boulder maze and roll into the crate at the back.",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-gor-2",
+       "name": "High up near the central grate",
+       "area": "Goron City",
+       "age": "adult",
+       "how": "Hookshot it from below; it's up near the climbable grate by the central rock formation.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "conflict": "Gamertag's list says 'on the ceiling, seen by heading north from the entrance and turning back'. Respec says loop the west side, drop a level, near the climbable grate. Same spider, different directions.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dmc-1",
+       "name": "Crates inside the summit entrance",
+       "area": "Death Mountain Crater",
+       "age": "child",
+       "how": "Smash the crates on the left just inside. Get out quickly: the heat hurts child Link.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dmc-2",
+       "name": "Soft soil by the Bolero warp pad",
+       "area": "Death Mountain Crater",
+       "age": "child",
+       "how": "Warp in with the Bolero of Fire as a child, bug the soil, plant a bean, warp out.",
+       "needs": "Bolero of Fire, bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g8",
+     "title": "Zora River, Domain & Fountain",
+     "entries": [
+      {
+       "id": "gs-zr-1",
+       "name": "Soft soil by the bean seller",
+       "area": "Zora River",
+       "age": "child",
+       "how": "Bug the soil beside the Magic Bean seller, then plant a bean.",
+       "needs": "Bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-zr-2",
+       "name": "Rock near the Zora Domain end",
+       "area": "Zora River",
+       "age": "child",
+       "how": "Near the waterfall end, on the back of one of the rock formations / raised platform.",
+       "needs": "Boomerang",
+       "time": "night",
+       "status": "verified",
+       "conflict": "The loosest spot in every list. Respec gives no time; Game8/Nintendo Life/VGC say night.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-zr-3",
+       "name": "High wall past the last bridge",
+       "area": "Zora River",
+       "age": "adult",
+       "how": "As you round the corner to the eastern end of the river, turn round and look up.",
+       "needs": "Hookshot",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-zr-4",
+       "name": "Wall of the raised area (bean ledge)",
+       "area": "Zora River",
+       "age": "adult",
+       "how": "Ride the bean plant (or climb the ladder) to the raised area; the spider is on the wall to the west.",
+       "needs": "Hookshot",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-zd-1",
+       "name": "Top of the frozen waterfall",
+       "area": "Zora Domain",
+       "age": "adult",
+       "how": "Stand at the old diving-game ledge and look left.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "conflict": "Game8 says night-only; Nintendo Life places it nearer the king's chamber.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-zf-1",
+       "name": "Lone tree at the south end",
+       "area": "Zora Fountain",
+       "age": "child",
+       "how": "Roll into the tree on the little island area.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-zf-2",
+       "name": "Slanted ruins by Jabu-Jabu",
+       "area": "Zora Fountain",
+       "age": "child",
+       "how": "Climb the slanted ruins near Jabu-Jabu; the spider is on the cliff wall.",
+       "needs": "Boomerang",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-zf-3",
+       "name": "Silver boulder cave",
+       "area": "Zora Fountain",
+       "age": "adult",
+       "how": "Lift the silver boulder near the Great Fairy, use the Lenses past the invisible Skulltulas, climb out; the spider is on the ceiling behind you.",
+       "needs": "Silver Gauntlets, Lenses of Truth",
+       "status": "verified",
+       "conflict": "Corner disputed (southwest vs southeast). Look for the silver boulder.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g9",
+     "title": "Lake Hylia",
+     "entries": [
+      {
+       "id": "gs-lh-1",
+       "name": "Soft soil by the Lakeside Laboratory",
+       "area": "Lake Hylia",
+       "age": "child",
+       "how": "Bug the soil outside the lab, then plant a bean.",
+       "needs": "Bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-lh-2",
+       "name": "Lab wall, seen from the bridge",
+       "area": "Lake Hylia",
+       "age": "child",
+       "how": "Stand on the bridge by the lab and look at its outside wall.",
+       "needs": "Boomerang",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-lh-3",
+       "name": "Southwest islet crawlspace",
+       "area": "Lake Hylia",
+       "age": "child",
+       "how": "Crawl into the gap on the tiny outcrop in the far southwest.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-lh-4",
+       "name": "Top of the dead tree",
+       "area": "Lake Hylia",
+       "age": "adult",
+       "how": "On the island above the Water Temple, Longshot the vines on the tree and climb.",
+       "needs": "Longshot",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-lh-5",
+       "name": "Crate at the bottom of the lab tank",
+       "area": "Lake Hylia",
+       "age": "adult",
+       "how": "Sink in the lab's tank with Iron Boots and roll into the crate; kill the spider with the Hookshot.",
+       "needs": "Iron Boots",
+       "status": "verified",
+       "conflict": "A Respec reader says you must roll into the crate, not Hookshot it.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g10",
+     "title": "Gerudo Valley, Fortress & Desert",
+     "entries": [
+      {
+       "id": "gs-gv-1",
+       "name": "Under the first small bridge",
+       "area": "Gerudo Valley",
+       "age": "child",
+       "how": "On the wall under the little wooden bridge as you enter.",
+       "needs": "Boomerang",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-gv-2",
+       "name": "Soft soil on the cow ledge",
+       "area": "Gerudo Valley",
+       "age": "child",
+       "how": "Glide a Cucco down from the bridge to the ledge with a Gerudo and a cow. Bug the soil, plant a bean.",
+       "needs": "Cucco, bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-gv-3",
+       "name": "Behind the carpenters' tent",
+       "area": "Gerudo Valley",
+       "age": "adult",
+       "how": "Cross the broken bridge; the spider is on the wall behind the tents.",
+       "needs": "Longshot or Epona",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-gv-4",
+       "name": "Rock formation opposite the tent",
+       "area": "Gerudo Valley",
+       "age": "adult",
+       "how": "Up on the big rock arch near the tents.",
+       "needs": "Longshot",
+       "time": "night",
+       "status": "verified",
+       "conflict": "Nintendo Life: on rocks south of the tent.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-gf-1",
+       "name": "East end of the fortress",
+       "area": "Gerudo Fortress",
+       "age": "adult",
+       "how": "Facing the far-east door, on the upper wall to your right.",
+       "needs": "Longshot (or Hookshot from a Pierre spot)",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-gf-2",
+       "name": "Behind the far archery target",
+       "area": "Gerudo Fortress",
+       "age": "adult",
+       "how": "Horseback Archery Range: on the back of the north-east target.",
+       "needs": "Longshot",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-md-1",
+       "name": "Inside the desert stone building",
+       "area": "Mirage Desert",
+       "age": "adult",
+       "how": "Drop down the pit/ladder inside the small building halfway across.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-edc-1",
+       "name": "Soft soil beside the Spirit Temple",
+       "area": "Evil Desert Colossus",
+       "age": "child",
+       "how": "Warp in with the Requiem of Spirit as a child; bug the soil left of the entrance, then plant a bean.",
+       "needs": "Requiem of Spirit, bottled bug",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "gs-edc-2",
+       "name": "Bean ride to a rock",
+       "area": "Evil Desert Colossus",
+       "age": "adult",
+       "how": "Ride the bean plant from the temple soil; it passes a rock with the spider.",
+       "needs": "Magic Bean planted as a child",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-edc-3",
+       "name": "North cliff, under the birds",
+       "area": "Evil Desert Colossus",
+       "age": "adult",
+       "how": "On the cliff wall at the north end.",
+       "needs": "Longshot",
+       "time": "night",
+       "status": "verified",
+       "conflict": "VGC: a wall near the temple entrance.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g11",
+     "title": "Great Deku Tree",
+     "entries": [
+      {
+       "id": "gs-dt-1",
+       "name": "Compass room ledge",
+       "area": "Great Deku Tree",
+       "age": "child",
+       "how": "Hit the switch, jump the gap and go left to an alcove.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dt-2",
+       "name": "Basement vines",
+       "area": "Great Deku Tree",
+       "age": "child",
+       "how": "After breaking the web into the basement, turn round to face the vines.",
+       "needs": "Slingshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dt-3",
+       "name": "Basement grate in the water room",
+       "area": "Great Deku Tree",
+       "age": "child",
+       "how": "On the bars at the north wall.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dt-4",
+       "name": "Behind the web in the larvae room",
+       "area": "Great Deku Tree",
+       "age": "child",
+       "how": "Burn the north-west web and go through the short passage.",
+       "needs": "Deku Stick",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g12",
+     "title": "Dodongo Cavern",
+     "entries": [
+      {
+       "id": "gs-dc-1",
+       "name": "Bombable wall in the Baby Dodongo corridor",
+       "area": "Dodongo Cavern",
+       "age": "child",
+       "how": "1F east side, southern corridor. Blow the cracked wall (a Baby Dodongo works too).",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dc-2",
+       "name": "Staircase room vines",
+       "area": "Dodongo Cavern",
+       "age": "child",
+       "how": "Loop round behind the big staircase and look up.",
+       "needs": "Slingshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dc-3",
+       "name": "Room with two Dodongos",
+       "area": "Dodongo Cavern",
+       "age": "child",
+       "how": "North of the main chamber: blast the rock to a room with two Dodongos; the spider is behind the big rock.",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dc-4",
+       "name": "Past the skull's mouth",
+       "area": "Dodongo Cavern",
+       "age": "child",
+       "how": "Behind a bombable wall near an Armos statue (time the throw).",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-dc-5",
+       "name": "Scarecrow ledge (adult)",
+       "area": "Dodongo Cavern",
+       "age": "adult",
+       "how": "Back in the Baby Dodongo corridor, play the Scarecrow Song at the high ledge and Hookshot to Pierre.",
+       "needs": "Hookshot, Scarecrow Song",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g13",
+     "title": "Lord Jabu-Jabu's Belly",
+     "entries": [
+      {
+       "id": "gs-jj-1",
+       "name": "Vines in the Map room",
+       "area": "Lord Jabu-Jabu's Belly",
+       "age": "child",
+       "how": "Raise the water, then climb the vines opposite the map chest.",
+       "status": "verified",
+       "conflict": "VGC calls it the Dungeon Map room; Gamertag says the pit with the water switch. Same room.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-jj-2",
+       "name": "Wall below the first hole",
+       "area": "Lord Jabu-Jabu's Belly",
+       "age": "child",
+       "how": "Drop with Ruto through the hole near where you met her; it's on the wall in front of you. Throw the Boomerang at the token too.",
+       "needs": "Boomerang",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-jj-3",
+       "name": "Second spider in the same area",
+       "area": "Lord Jabu-Jabu's Belly",
+       "age": "child",
+       "how": "On the ceiling of the passage ahead (Game8: wall just east).",
+       "needs": "Boomerang",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-jj-4",
+       "name": "Room before the boss",
+       "area": "Lord Jabu-Jabu's Belly",
+       "age": "child",
+       "how": "High on the vine pillar.",
+       "needs": "Boomerang",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g14",
+     "title": "Forest Temple",
+     "entries": [
+      {
+       "id": "gs-ft-1",
+       "name": "Entrance courtyard vines",
+       "area": "Forest Temple",
+       "age": "adult",
+       "how": "Climb the vines in the first room and Hookshot it at the top.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-ft-2",
+       "name": "Main hall by the north door",
+       "area": "Forest Temple",
+       "age": "adult",
+       "how": "Stand at the back door, turn round and look to Link's left.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-ft-3",
+       "name": "Courtyard ledge after the Boss Key",
+       "area": "Forest Temple",
+       "age": "adult",
+       "how": "Drop to the balcony, follow the ledge south a little and Hookshot it off the wall.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-ft-4",
+       "name": "Pierre above the shortcut-block door",
+       "area": "Forest Temple",
+       "age": "adult",
+       "how": "East room by the stream: after pushing the shortcut block, play the Scarecrow Song above the doorway and Hookshot to Pierre.",
+       "needs": "Hookshot, Scarecrow Song",
+       "status": "verified",
+       "conflict": "Gamertag Mythras thinks this balcony spider replaced one of the original courtyard spiders; no other source says which spiders moved.",
+       "tags": [
+        "moved?"
+       ],
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-ft-5",
+       "name": "Rotating basement alcove",
+       "area": "Forest Temple",
+       "age": "adult",
+       "how": "In one of the alcoves revealed as you turn the basement room.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g15",
+     "title": "Fire Temple",
+     "entries": [
+      {
+       "id": "gs-fire-1",
+       "name": "Song of Time block room",
+       "area": "Fire Temple",
+       "age": "adult",
+       "how": "In the first lava room, ride the rising platform up, play the Song of Time on the block, beat the Like Like.",
+       "needs": "Song of Time",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-fire-2",
+       "name": "Boulder maze: north cracked wall",
+       "area": "Fire Temple",
+       "age": "adult",
+       "how": "Bomb the cracked wall on the north side of the rolling-boulder maze.",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-fire-3",
+       "name": "Pierre above the upper maze",
+       "area": "Fire Temple",
+       "age": "adult",
+       "how": "On the maze's upper level face south-west, play the Scarecrow Song, Hookshot to Pierre, then the target, elevator and grates.",
+       "needs": "Hookshot, Scarecrow Song",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-fire-4",
+       "name": "Room straight after the Pierre spider",
+       "area": "Fire Temple",
+       "age": "adult",
+       "how": "Just round the corner through the next door.",
+       "needs": "Hookshot, Scarecrow Song",
+       "status": "verified",
+       "conflict": "Nintendo Life's list puts it in the Megaton Hammer room; a reader comment there says that's wrong and matches Game8/VGC/Respec.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-fire-5",
+       "name": "Hammer rubble in the Boss Key wing",
+       "area": "Fire Temple",
+       "age": "adult",
+       "how": "Smash the statue blocking the lower-floor door of the entrance room; in the room beyond, hammer the rock pile.",
+       "needs": "Megaton Hammer",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g16",
+     "title": "Ice Cavern",
+     "entries": [
+      {
+       "id": "gs-ic-1",
+       "name": "Spinning blade room",
+       "area": "Ice Cavern",
+       "age": "adult",
+       "how": "High on the wall; easy to spot gold on blue.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-ic-2",
+       "name": "Compass room",
+       "area": "Ice Cavern",
+       "age": "adult",
+       "how": "Stand by the Compass chest and look north-west.",
+       "needs": "Hookshot, Blue Fire to get there",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-ic-3",
+       "name": "Sliding-block room",
+       "area": "Ice Cavern",
+       "age": "adult",
+       "how": "As you step onto the ice, turn back and look up.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "conflict": "Ceiling (Nintendo Life list, VGC) vs east wall above the puzzle (Game8, Nintendo Life walkthrough).",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g17",
+     "title": "Water Temple",
+     "entries": [
+      {
+       "id": "gs-wt-1",
+       "name": "Basement room in the east",
+       "area": "Water Temple",
+       "age": "adult",
+       "how": "After the water level changes, go behind the floating block to B1, hit the switch and float into the room.",
+       "needs": "Iron Boots, Hookshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-wt-2",
+       "name": "Top of the central pillar",
+       "area": "Water Temple",
+       "age": "adult",
+       "how": "Longshot up to a ceiling panel inside the central pillar to reach a new height.",
+       "needs": "Longshot",
+       "status": "verified",
+       "conflict": "Respec: with the water at the middle (green) level. Game8/Nintendo Life: with the water low.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-wt-3",
+       "name": "Bomb wall at mid water level",
+       "area": "Water Temple",
+       "age": "adult",
+       "how": "With the water at the middle level, bomb your way into the east (blue-light) room.",
+       "needs": "Bombs (a Bombchu is easiest)",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-wt-4",
+       "name": "Whirlpool channel after Dark Link",
+       "area": "Water Temple",
+       "age": "adult",
+       "how": "At the U-bend, look up above the water and Longshot it from below.",
+       "needs": "Longshot, Iron Boots",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-wt-5",
+       "name": "Rolling-boulder hall waterfall",
+       "area": "Water Temple",
+       "age": "adult",
+       "how": "After the Boss Key, look up where the water cascades down.",
+       "needs": "Longshot (Nintendo Life: Hookshot)",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g18",
+     "title": "Bottom of the Well",
+     "entries": [
+      {
+       "id": "gs-botw-1",
+       "name": "Like Like room",
+       "area": "Bottom of the Well",
+       "age": "child",
+       "how": "With the Lenses, cross from the Beamos room to the room opposite; beat the Like Like.",
+       "needs": "Lenses of Truth, Boomerang",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-botw-2",
+       "name": "West locked door",
+       "area": "Bottom of the Well",
+       "age": "child",
+       "how": "Kill the Deku Baba inside.",
+       "needs": "Small Key, Boomerang",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-botw-3",
+       "name": "East locked door",
+       "area": "Bottom of the Well",
+       "age": "child",
+       "how": "Use the Lenses to find the invisible path to it.",
+       "needs": "Small Key, Lenses of Truth",
+       "status": "verified",
+       "conflict": "VGC says this spider is in a coffin.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g19",
+     "title": "Shadow Temple",
+     "entries": [
+      {
+       "id": "gs-st-1",
+       "name": "Past the invisible scythe",
+       "area": "Shadow Temple",
+       "age": "adult",
+       "how": "Beat the Like Like in the far room; the door it opens leads to the spider (plus an invisible chest).",
+       "needs": "Lenses of Truth",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-st-2",
+       "name": "Falling-spikes room",
+       "area": "Shadow Temple",
+       "age": "adult",
+       "how": "Push the block through, climb on top of the spike blocks, look up and left.",
+       "needs": "Longshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-st-3",
+       "name": "Fan corridor",
+       "area": "Shadow Temple",
+       "age": "adult",
+       "how": "After hookshotting over a gap in front of a fan, turn round.",
+       "needs": "Longshot, Iron Boots",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-st-4",
+       "name": "Three skull pots",
+       "area": "Shadow Temple",
+       "age": "adult",
+       "how": "West room after the boat ride: throw bombs into the three pots.",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-st-5",
+       "name": "Pierre before the ferry",
+       "area": "Shadow Temple",
+       "age": "adult",
+       "how": "Pull the block aside at the bottom of the elevator, play the Scarecrow Song and Hookshot up to Pierre.",
+       "needs": "Longshot, Scarecrow Song",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gs-g20",
+     "title": "Spirit Temple",
+     "entries": [
+      {
+       "id": "gs-spt-1",
+       "name": "Child: gem-fence room",
+       "area": "Spirit Temple",
+       "age": "child",
+       "how": "On the far side of the gate you open by collecting the gems.",
+       "needs": "Boomerang",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-spt-2",
+       "name": "Child: big statue room",
+       "area": "Spirit Temple",
+       "age": "child",
+       "how": "Ground floor, far right of the statue near the big chest.",
+       "needs": "Bombchus to open the way",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-spt-3",
+       "name": "Child: above the door",
+       "area": "Spirit Temple",
+       "age": "child",
+       "how": "Leaving the sun-block room, look behind you above the door.",
+       "needs": "Boomerang",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-spt-4",
+       "name": "Adult: boulder room alcove",
+       "area": "Spirit Temple",
+       "age": "adult",
+       "how": "One of the two alcoves the blue Song of Time block can cover. Look first; play the song if the alcove is blocked.",
+       "needs": "Song of Time",
+       "status": "verified",
+       "conflict": "Whether the song moves the block into or out of the alcove differs between guides.",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      },
+      {
+       "id": "gs-spt-5",
+       "name": "Adult: Pierre in the statue room",
+       "area": "Spirit Temple",
+       "age": "adult",
+       "how": "From the ledge near the statue's hand, play the Scarecrow Song for Pierre on the north-west ledge.",
+       "needs": "Hookshot, Scarecrow Song",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmGS"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hp",
+   "title": "Hearts",
+   "short": "Hearts",
+   "icon": "❤️",
+   "intro": "36 Pieces of Heart + 8 Heart Containers = 20 hearts. Press A to pick up a piece in the remake.",
+   "src": [
+    "respec",
+    "gtmHP",
+    "vgcHP",
+    "gtmChanges"
+   ],
+   "groups": [
+    {
+     "id": "hp-g1",
+     "title": "Kakariko Village & Graveyard (8)",
+     "entries": [
+      {
+       "id": "hp-kak-owlroof",
+       "name": "Roof drop after the owl ride",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "Let Kaepora Gaebora fly you down from the Death Mountain summit. Don't jump off the roof he drops you on: walk to its south edge and drop to the roof behind.",
+       "status": "verified",
+       "conflict": "VGC adds that adult Link can reach it with the Hookshot.",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-kak-windmill",
+       "name": "Windmill upper level",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "Dampé's race spits you out in the windmill; hop over to the piece.",
+       "needs": "Hookshot (from the race)",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-kak-roofman",
+       "name": "Man sitting on the rooftop",
+       "area": "Kakariko Village",
+       "age": "either",
+       "how": "Talk to the man on the blue-roofed house.",
+       "needs": "Cucco (child) or Hookshot (adult)",
+       "status": "verified",
+       "conflict": "Respec & VGC: as a child, climb behind the windmill and glide down with a Cucco. Game8/Nintendo Life: as an adult, Hookshot up from the Potion Shop's back exit.",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-kak-50",
+       "name": "50 Gold Skulltula tokens",
+       "area": "Kakariko Village",
+       "age": "either",
+       "how": "Reward at the House of Skulltula (House Covered in Cobwebs).",
+       "needs": "50 tokens",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP",
+        "vgcGS",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "hp-gy-dig",
+       "name": "Dampé's grave-digging tour",
+       "area": "Kakariko Graveyard",
+       "age": "child",
+       "how": "At night pay Dampé 10 Rupees a dig; he now follows you and you pick the spot. When he says it's 'something hard' and asks for 5 more, that's the piece.",
+       "needs": "Rupees",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-gy-grave",
+       "name": "Grotto under the right-hand grave",
+       "area": "Kakariko Graveyard",
+       "age": "either",
+       "how": "Facing the Royal Tomb, pull open the right-most normal grave and drop in. (No flowers mark it any more.)",
+       "status": "verified",
+       "conflict": "Nintendo Life says the Sun's Song is no longer needed inside.",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-gy-bean",
+       "name": "Graveyard bean platform",
+       "area": "Kakariko Graveyard",
+       "age": "both",
+       "how": "Plant a bean in the soft soil by the tree as a child; ride it as an adult.",
+       "needs": "Magic Bean",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-gy-race",
+       "name": "Beat Dampé's race in under a minute",
+       "area": "Kakariko Graveyard",
+       "age": "adult",
+       "how": "Race Dampé a second time and finish under 60 seconds.",
+       "needs": "Hookshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hp-g2",
+     "title": "Zora River, Domain & Fountain (7)",
+     "entries": [
+      {
+       "id": "hp-zr-frogs-storms",
+       "name": "Frogs: Song of Storms",
+       "area": "Zora River",
+       "age": "child",
+       "how": "Play the Song of Storms to the frogs on the log in the river's northern alcove.",
+       "needs": "Song of Storms",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-zr-frogs-game",
+       "name": "Frogs: songs + minigame",
+       "area": "Zora River",
+       "age": "child",
+       "how": "Play Zelda's Lullaby, Saria's Song, Epona's Song, Sun's Song and Song of Time until all five frogs are grown, then win their button game.",
+       "needs": "5 songs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-zr-pillar",
+       "name": "Cucco glide to the pillar",
+       "area": "Zora River",
+       "age": "child",
+       "how": "Climb to the raised area, take the Cucco out of the grass grotto and glide to the piece on the pillar.",
+       "needs": "Cucco",
+       "status": "verified",
+       "conflict": "VGC: adult Link can also use the bean platform.",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-zr-ledge",
+       "name": "Ledge near the Zora Domain entrance",
+       "area": "Zora River",
+       "age": "child",
+       "how": "Carry a Cucco up the zig-zag path and glide back to the ledge.",
+       "needs": "Cucco",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-zd-torches",
+       "name": "Torch race behind the waterfall",
+       "area": "Zora Domain",
+       "age": "child",
+       "how": "Light every torch along the domain's path in time; a chest appears behind the waterfall.",
+       "needs": "Deku Stick (Respec also uses Din's Fire)",
+       "status": "verified",
+       "conflict": "Number of torches and whether Din's Fire is needed differ between guides. Light them all, fast.",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-zf-iceberg",
+       "name": "Iceberg off the ice bridge",
+       "area": "Zora Fountain",
+       "age": "adult",
+       "how": "From the ice bridge to the Ice Cavern, hop east across the loose ice blocks.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-zf-bottom",
+       "name": "Bottom of the fountain",
+       "area": "Zora Fountain",
+       "age": "adult",
+       "how": "Float out to the middle and sink with the Iron Boots.",
+       "needs": "Iron Boots",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hp-g3",
+     "title": "Death Mountain & Goron City (5)",
+     "entries": [
+      {
+       "id": "hp-dmt-bean",
+       "name": "Bean above Dodongo Cavern",
+       "area": "Death Mountain Trail",
+       "age": "both",
+       "how": "Plant a bean at the cavern entrance as a child; ride it as an adult.",
+       "needs": "Magic Bean",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-gor-vase",
+       "name": "Spinning vase",
+       "area": "Goron City",
+       "age": "child",
+       "how": "Light the torches around the giant vase with a Deku Stick so it spins, then toss a bomb in from a ledge one floor above Darunia's room.",
+       "needs": "Deku Stick, Bombs",
+       "status": "verified",
+       "conflict": "Zelda Wiki (via Gamertag): the first bomb always pays out. Game8 still says it depends on the face it stops on.",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-dmc-grate",
+       "name": "Down the grates in the crater",
+       "area": "Death Mountain Crater",
+       "age": "adult",
+       "how": "From the summit entrance, climb down the grating in the south to the platform.",
+       "needs": "Goron Tunic recommended",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-dmc-bean",
+       "name": "Crater bean platform",
+       "area": "Death Mountain Crater",
+       "age": "both",
+       "how": "Plant a bean by the Bolero warp pad as a child (warp in, be quick); ride it as an adult to the rock pillar.",
+       "needs": "Bolero of Fire, Magic Bean",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-dmc-scrub",
+       "name": "NEW: Crater Business Scrub",
+       "area": "Death Mountain Crater",
+       "age": "child",
+       "how": "Enter from the summit side, go left/west and down to a Business Scrub. Beat it, then buy the piece for 100 Rupees. Warp out before the heat gets you.",
+       "needs": "100 Rupees",
+       "status": "verified",
+       "tags": [
+        "new"
+       ],
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hp-g4",
+     "title": "Castle Town & Hyrule Field (5)",
+     "entries": [
+      {
+       "id": "hp-ct-dog",
+       "name": "Return Richard the dog",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "At night, find the white dog Richard (talk to make him follow) and bring him to the lady in the market.",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-ct-chest",
+       "name": "Treasure Chest Shop",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "At night, play the alley game (10 Rupees). The Lenses of Truth show what's in each chest.",
+       "needs": "Lenses of Truth",
+       "time": "night",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-ct-bowling",
+       "name": "Bombchu Bowling prize",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "Play (10 Rupees a game) until the piece comes up in the prize rotation.",
+       "needs": "Bombs unlocked",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-hf-scrub",
+       "name": "MOVED: Password Business Scrub",
+       "area": "Hyrule Field",
+       "age": "both",
+       "how": "Bomb into the grotto by the Castle Town walls as a child (the Scrub won't sell). As an adult read the Fairy note on the tree beside it. As a child again, say 'Sell somethin', will ya?' and pay 100 Rupees.",
+       "needs": "100 Rupees, both ages",
+       "status": "verified",
+       "conflict": "Location wording: VGC 'right of the drawbridge'; Respec 'strip of land east of Castle Town with a single tree'. Password spelling varies ('something' vs 'somethin'').",
+       "tags": [
+        "moved"
+       ],
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "hp-hf-chest",
+       "name": "MOVED: Locked chest under the red cliffs",
+       "area": "Hyrule Field",
+       "age": "both",
+       "how": "Under the reddish rock outcrop near the Gerudo Valley entrance. As an adult read the Fairy note by the chest (it looks opened), then return as a child and open it.",
+       "needs": "Both ages",
+       "status": "verified",
+       "conflict": "Game8 starts with a child visit first (child, adult, child). Doing that covers every version.",
+       "tags": [
+        "moved"
+       ],
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP",
+        "gtmChanges"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hp-g5",
+     "title": "Lake Hylia & the Gerudo side (8)",
+     "entries": [
+      {
+       "id": "hp-lh-fish",
+       "name": "Fishing Pond (child)",
+       "area": "Lake Hylia",
+       "age": "child",
+       "how": "Catch a big fish without the Sinking Lure and show the owner.",
+       "needs": "Rupees for the pond",
+       "status": "verified",
+       "conflict": "Minimum size: 50 cm (VGC, Game8, Nintendo Life) vs 55 cm (Respec). Aim for 55+.",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-lh-labroof",
+       "name": "Lakeside Laboratory roof",
+       "area": "Lake Hylia",
+       "age": "both",
+       "how": "Plant a bean outside the lab as a child; ride it as an adult and hop off on the roof.",
+       "needs": "Magic Bean (or Scarecrow Song + Hookshot)",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-lh-dive",
+       "name": "Lab tank deep dive",
+       "area": "Lake Hylia",
+       "age": "either",
+       "how": "Without Iron Boots, dive to the bottom of the lab's tank. The scientist pays out.",
+       "needs": "Golden Scale",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-gv-chest",
+       "name": "Cucco glide to the chest",
+       "area": "Gerudo Valley",
+       "age": "child",
+       "how": "Grab the Cucco left of the bridge and glide south-west to the chest across the river.",
+       "needs": "Cucco",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-gv-waterfall",
+       "name": "Behind the waterfall",
+       "area": "Gerudo Valley",
+       "age": "child",
+       "how": "Glide down to the cow ledge, then take the new stairs by the waterfall up to the hidden spot.",
+       "needs": "Cucco",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-gf-roof",
+       "name": "Fortress rooftop chest",
+       "area": "Gerudo Fortress",
+       "age": "adult",
+       "how": "Climb inside to the high ledge and Hookshot over to the big chest on the roof.",
+       "needs": "Hookshot, Scarecrow Song",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-gf-archery",
+       "name": "Horseback Archery",
+       "area": "Gerudo Fortress",
+       "age": "adult",
+       "how": "Daytime, past the south-east exit. Score enough points in one run.",
+       "needs": "Epona, Fairy Bow, Gerudo Pass",
+       "status": "verified",
+       "conflict": "Score disagreement: 750 (Zelda Wiki, Game8 range page), 700+ (VGC), 1,000 (Respec, Nintendo Life). Aim for 1,400+ to get the Biggest Quiver in the same run.",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-edc-bean",
+       "name": "Colossus bean ride",
+       "area": "Evil Desert Colossus",
+       "age": "both",
+       "how": "Plant a bean left of the Spirit Temple as a child; ride it as an adult to the rock arch.",
+       "needs": "Requiem of Spirit, Magic Bean",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hp-g6",
+     "title": "Lon Lon Ranch & Lost Woods (3)",
+     "entries": [
+      {
+       "id": "hp-llr",
+       "name": "Silo crawlspace",
+       "area": "Lon Lon Ranch",
+       "age": "child",
+       "how": "In the tall storage building at the back, move the crates and crawl through the gap.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-lw-skullkids",
+       "name": "Skull Kids' ocarina game",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Turn right from the entrance, stand on the stump and repeat the two Skull Kids' tunes for all three rounds.",
+       "needs": "Ocarina",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      },
+      {
+       "id": "hp-lw-saria",
+       "name": "Saria's Song to the Skull Kid",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Turn left from the entrance and play Saria's Song to the Skull Kid on the stump.",
+       "needs": "Saria's Song",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmHP",
+        "vgcHP"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hp-g7",
+     "title": "Heart Containers (8)",
+     "entries": [
+      {
+       "id": "hc-gohma",
+       "name": "Gohma",
+       "area": "Great Deku Tree",
+       "age": "child",
+       "how": "Boss of the Great Deku Tree.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmHoFF"
+       ]
+      },
+      {
+       "id": "hc-kingdodongo",
+       "name": "King Dodongo",
+       "area": "Dodongo Cavern",
+       "age": "child",
+       "how": "Boss of Dodongo Cavern.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmHoFF"
+       ]
+      },
+      {
+       "id": "hc-barinade",
+       "name": "Barinade",
+       "area": "Lord Jabu-Jabu's Belly",
+       "age": "child",
+       "how": "Boss of Jabu-Jabu.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmHoFF"
+       ]
+      },
+      {
+       "id": "hc-phantom",
+       "name": "Phantom Ganon",
+       "area": "Forest Temple",
+       "age": "adult",
+       "how": "Boss of the Forest Temple.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmHoFF"
+       ]
+      },
+      {
+       "id": "hc-volvagia",
+       "name": "Volvagia",
+       "area": "Fire Temple",
+       "age": "adult",
+       "how": "Boss of the Fire Temple.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmHoFF"
+       ]
+      },
+      {
+       "id": "hc-morpha",
+       "name": "Morpha",
+       "area": "Water Temple",
+       "age": "adult",
+       "how": "Boss of the Water Temple.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmHoFF"
+       ]
+      },
+      {
+       "id": "hc-bongo",
+       "name": "Bongo Bongo",
+       "area": "Shadow Temple",
+       "age": "adult",
+       "how": "Boss of the Shadow Temple.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmHoFF"
+       ]
+      },
+      {
+       "id": "hc-twinrova",
+       "name": "Twinrova",
+       "area": "Spirit Temple",
+       "age": "adult",
+       "how": "Boss of the Spirit Temple.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmHoFF"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "songs",
+   "title": "Songs",
+   "short": "Songs",
+   "icon": "🎵",
+   "intro": "12 songs plus the Scarecrow Song you compose. You can also hum learned songs into the Switch 2 mic.",
+   "src": [
+    "respec",
+    "gtmSongs",
+    "vgcSongs",
+    "vgcScarecrow"
+   ],
+   "groups": [
+    {
+     "id": "songs-g1",
+     "title": "Child songs",
+     "entries": [
+      {
+       "id": "song-lullaby",
+       "name": "Zelda's Lullaby",
+       "area": "Hyrule Castle",
+       "age": "child",
+       "how": "Taught by Impa after you meet Zelda in the castle courtyard.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-saria",
+       "name": "Saria's Song",
+       "area": "Sacred Grove",
+       "age": "child",
+       "how": "Follow the music through the Lost Woods to Saria at the top of the Sacred Grove (after meeting Zelda).",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-epona",
+       "name": "Epona's Song",
+       "area": "Lon Lon Ranch",
+       "age": "child",
+       "how": "After waking Talon, take out your ocarina by Malon in the corral.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-sun",
+       "name": "Sun's Song",
+       "area": "Kakariko Graveyard",
+       "age": "child",
+       "how": "Play Zelda's Lullaby on the Triforce mark in front of the Royal Family's Tomb and reach the inscription at the end.",
+       "needs": "Zelda's Lullaby",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-time",
+       "name": "Song of Time",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "With all three Spiritual Stones, approach Castle Town: dive for the Ocarina of Time in the moat and Zelda teaches it in a vision.",
+       "needs": "3 Spiritual Stones",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-storms",
+       "name": "Song of Storms",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "As an adult, take out your ocarina in front of the windmill's music man. (Teach it back to him as a child to drain the well.)",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "songs-g2",
+     "title": "Warp songs (taught by Sheik)",
+     "entries": [
+      {
+       "id": "song-minuet",
+       "name": "Minuet of the Forest",
+       "area": "Sacred Grove",
+       "age": "adult",
+       "how": "At the top of the Sacred Grove, after getting past adult Mido with Saria's Song.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-prelude",
+       "name": "Prelude of Light",
+       "area": "Temple of Time",
+       "age": "adult",
+       "how": "Return to the Temple of Time after the Forest Temple.",
+       "needs": "Forest Temple cleared",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-bolero",
+       "name": "Bolero of Fire",
+       "area": "Death Mountain Crater",
+       "age": "adult",
+       "how": "Hookshot across the broken bridge in the crater.",
+       "needs": "Hookshot, Goron Tunic",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-serenade",
+       "name": "Serenade of Water",
+       "area": "Ice Cavern",
+       "age": "adult",
+       "how": "At the end of the Ice Cavern after the Iron Boots chest.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-nocturne",
+       "name": "Nocturne of Shadow",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "Return to Kakariko after the Water Temple.",
+       "needs": "Water Temple cleared",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "song-requiem",
+       "name": "Requiem of Spirit",
+       "area": "Evil Desert Colossus",
+       "age": "adult",
+       "how": "At the Spirit Temple entrance. If walking up does nothing, step inside and back out.",
+       "needs": "Gerudo Pass, cross Mirage Desert",
+       "status": "verified",
+       "conflict": "Trigger differs: VGC/Nintendo Life say after you enter and leave; Game8 says on approach.",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcSongs"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "songs-g3",
+     "title": "Your own song",
+     "entries": [
+      {
+       "id": "song-scarecrow",
+       "name": "Scarecrow Song",
+       "area": "Lake Hylia",
+       "age": "both",
+       "how": "As a child, compose a 6–8 note tune for Bonooru (the scarecrow) by the lake. As an adult, play it back to him. It's now saved in your songbook. Pierre spots are marked by swirling straw.",
+       "needs": "Both ages",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "vgcScarecrow"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "equip",
+   "title": "Equipment",
+   "short": "Gear",
+   "icon": "🛡️",
+   "intro": "Swords, shields, tunics and boots. The Kokiri Tunic and Kokiri Boots are worn from the start.",
+   "src": [
+    "respec",
+    "gtmWalk",
+    "gtmShop",
+    "vgcBiggoron",
+    "gtm100"
+   ],
+   "groups": [
+    {
+     "id": "equip-g1",
+     "title": "Swords",
+     "entries": [
+      {
+       "id": "eq-kokiri-sword",
+       "name": "Kokiri Sword",
+       "area": "Kokiri Forest",
+       "age": "child",
+       "how": "South-west of the village: crawl through the gap, dodge the boulder and climb to the chest.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "eq-master-sword",
+       "name": "Master Sword",
+       "area": "Temple of Time",
+       "age": "child",
+       "how": "Open the Door of Time with the Song of Time and pull it from the pedestal.",
+       "needs": "3 Spiritual Stones, Song of Time",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "eq-giants-knife",
+       "name": "Giant's Knife",
+       "area": "Goron City",
+       "age": "adult",
+       "how": "Buy from Medigoron (path on the right of the entrance). It breaks after use; the Biggoron Sword replaces it.",
+       "needs": "Rupees (Respec: 200)",
+       "status": "verified",
+       "conflict": "The 200-Rupee price is from Respec only.",
+       "src": [
+        "respec",
+        "vgcBiggoron",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "eq-biggoron",
+       "name": "Biggoron Sword",
+       "area": "Death Mountain Trail",
+       "age": "adult",
+       "how": "End of the adult trading sequence (see Side Quests). Two-handed and unbreakable.",
+       "needs": "Adult trading sequence",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBiggoron",
+        "gtmTrade"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "equip-g2",
+     "title": "Shields",
+     "entries": [
+      {
+       "id": "eq-deku-shield",
+       "name": "Deku Shield",
+       "area": "Kokiri Forest",
+       "age": "child",
+       "how": "Kokiri Shop, 40 Rupees. Burns if it touches fire.",
+       "needs": "40 Rupees",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmShop"
+       ]
+      },
+      {
+       "id": "eq-hylian-shield",
+       "name": "Hylian Shield",
+       "area": "Kakariko Graveyard",
+       "age": "either",
+       "how": "Free: at night pull the second grave on the right of the path to the Royal Tomb from behind, play the Sun's Song to freeze the ReDead, open the chest. Or buy at the Bazaar for 80.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmShop",
+        "vgcFairies"
+       ]
+      },
+      {
+       "id": "eq-mirror-shield",
+       "name": "Mirror Shield",
+       "area": "Spirit Temple",
+       "age": "adult",
+       "how": "Adult half of the Spirit Temple, from the chest outside after a mid-boss.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "equip-g3",
+     "title": "Tunics",
+     "entries": [
+      {
+       "id": "eq-goron-tunic",
+       "name": "Goron Tunic",
+       "area": "Goron City",
+       "age": "adult",
+       "how": "Stop Darunia's son (the rolling Goron) with a bomb. Also sold at the Goron Shop for 600.",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmSongs",
+        "gtmShop"
+       ]
+      },
+      {
+       "id": "eq-zora-tunic",
+       "name": "Zora Tunic",
+       "area": "Zora Domain",
+       "age": "adult",
+       "how": "Thaw King Zora with Blue Fire from the Ice Cavern. Also sold at the Zora Shop for 600.",
+       "needs": "Blue Fire",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmShop"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "equip-g4",
+     "title": "Boots",
+     "entries": [
+      {
+       "id": "eq-iron-boots",
+       "name": "Iron Boots",
+       "area": "Ice Cavern",
+       "age": "adult",
+       "how": "Chest after the Ice Cavern mini-boss.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtmSongs"
+       ]
+      },
+      {
+       "id": "eq-hover-boots",
+       "name": "Hover Boots",
+       "area": "Shadow Temple",
+       "age": "adult",
+       "how": "Chest after the Dead Hand fight.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "items",
+   "title": "Items & Upgrades",
+   "short": "Items",
+   "icon": "🎒",
+   "intro": "Inventory, 5 bottles, 12 capacity upgrades, strength, scales and quest items.",
+   "src": [
+    "respec",
+    "gtmWalk",
+    "vgcBags",
+    "vgcBottles",
+    "vgcScales",
+    "vgcGauntlets",
+    "gtm100",
+    "gtmArrows"
+   ],
+   "groups": [
+    {
+     "id": "items-g1",
+     "title": "Inventory items",
+     "entries": [
+      {
+       "id": "it-sticks",
+       "name": "Deku Sticks",
+       "area": "Kokiri Forest",
+       "age": "child",
+       "how": "Dropped by Deku Babas; also sold at the Kokiri Shop.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmShop"
+       ]
+      },
+      {
+       "id": "it-nuts",
+       "name": "Deku Nuts",
+       "area": "Great Deku Tree",
+       "age": "child",
+       "how": "Chest in the room behind the Compass chest; also sold at the Kokiri Shop.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmShop"
+       ]
+      },
+      {
+       "id": "it-slingshot",
+       "name": "Fairy Slingshot",
+       "area": "Great Deku Tree",
+       "age": "child",
+       "how": "Chest in the Great Deku Tree.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "it-fairy-ocarina",
+       "name": "Fairy Ocarina",
+       "area": "Kokiri Forest",
+       "age": "child",
+       "how": "Saria gives it to you as you leave the forest.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "it-bombs",
+       "name": "Bombs (Bomb Bag)",
+       "area": "Dodongo Cavern",
+       "age": "child",
+       "how": "Big chest in Dodongo Cavern.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "vgcBags"
+       ]
+      },
+      {
+       "id": "it-boomerang",
+       "name": "Boomerang",
+       "area": "Lord Jabu-Jabu's Belly",
+       "age": "child",
+       "how": "Chest in Jabu-Jabu.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "it-ocarina-time",
+       "name": "Ocarina of Time",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "Dive for it in the Castle Town moat after collecting the three Spiritual Stones.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "vgcSongs"
+       ]
+      },
+      {
+       "id": "it-beans",
+       "name": "Magic Beans (all 10)",
+       "area": "Zora River",
+       "age": "child",
+       "how": "The bean seller by the river: 10 Rupees, then +10 per bean up to 100 (550 total).",
+       "needs": "Rupees",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "it-hookshot",
+       "name": "Hookshot",
+       "area": "Kakariko Graveyard",
+       "age": "adult",
+       "how": "Win Dampé's race in his grave (by the withered tree).",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "it-bow",
+       "name": "Fairy Bow",
+       "area": "Forest Temple",
+       "age": "adult",
+       "how": "Chest after the Stalfos fight.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "vgcBags"
+       ]
+      },
+      {
+       "id": "it-hammer",
+       "name": "Megaton Hammer",
+       "area": "Fire Temple",
+       "age": "adult",
+       "how": "Chest at the top of the Fire Temple.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "it-longshot",
+       "name": "Longshot",
+       "area": "Water Temple",
+       "age": "adult",
+       "how": "Chest after the Dark Link fight.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "it-fire-arrows",
+       "name": "Fire Arrows",
+       "area": "Lake Hylia",
+       "age": "adult",
+       "how": "After the Water Temple, shoot the rising sun from the island; swim to where the arrow lands.",
+       "needs": "Fairy Bow, full lake",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmArrows",
+        "vgcArrows"
+       ]
+      },
+      {
+       "id": "it-lens",
+       "name": "Lenses of Truth",
+       "area": "Bottom of the Well",
+       "age": "child",
+       "how": "Chest after the Dead Hand mini-boss. (Shares the mask slot on D-pad Up.)",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "it-bombchus",
+       "name": "Bombchus",
+       "area": "Spirit Temple",
+       "age": "either",
+       "how": "First found in a Spirit Temple chest (child); also Bombchu Bowling, the 40-token reward and the Bombchu shop.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmShop",
+        "vgcGS"
+       ]
+      },
+      {
+       "id": "it-ice-arrows",
+       "name": "Ice Arrows",
+       "area": "Gerudo Proving Grounds",
+       "age": "adult",
+       "how": "Big chest in the central maze of the Gerudo Proving Grounds (30 Rupees entry).",
+       "needs": "Gerudo Pass + many items",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmArrows",
+        "vgcArrows"
+       ]
+      },
+      {
+       "id": "it-light-arrows",
+       "name": "Light Arrows",
+       "area": "Temple of Time",
+       "age": "adult",
+       "how": "Given in a cutscene after the Spirit Temple.",
+       "needs": "All six medallions",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmArrows",
+        "vgcArrows"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "items-g2",
+     "title": "Bottles (5)",
+     "entries": [
+      {
+       "id": "bt-potion",
+       "name": "NEW: Potion Shop bug",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "Catch the escaped bug for the Potion Shop owner. The bottle comes with a Red Potion.",
+       "status": "verified",
+       "tags": [
+        "new"
+       ],
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "bt-cucco",
+       "name": "Super Cucco game",
+       "area": "Lon Lon Ranch",
+       "age": "child",
+       "how": "Find Talon's three Super Cuccos (they hold their heads higher). Comes with Lon Lon Milk.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "bt-kakariko",
+       "name": "Cucco Lady's seven Cuccos",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "Return all seven of her Cuccos to the pen.",
+       "status": "verified",
+       "spoiler": "1) building site by the pen; 2) village entrance; 3) road up to the Death Mountain gate (or the guard post); 4) crate in the middle of town; 5) brick pile by the building site (fly from the Skulltula House ledge); 6) fly a Cucco over the windmill fence; 7) up the ladder behind the windmill.",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "bt-ruto",
+       "name": "Ruto's letter",
+       "area": "Lake Hylia",
+       "age": "child",
+       "how": "Right in front of the underwater exit from Zora Domain. Read the letter, show King Zora, keep the bottle.",
+       "needs": "Silver Scale",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "bt-poe",
+       "name": "Poe Collector: 5 Big Poes",
+       "area": "Castle Town",
+       "age": "adult",
+       "how": "Sell 5 Big Poes to the Poe shop (was 10 on N64).",
+       "needs": "Epona, Fairy Bow, a bottle",
+       "status": "verified",
+       "tags": [
+        "changed"
+       ],
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "items-g3",
+     "title": "Capacity upgrades",
+     "entries": [
+      {
+       "id": "up-wallet-1",
+       "name": "Adult's Wallet (500)",
+       "area": "Kakariko Village",
+       "age": "either",
+       "how": "10 Gold Skulltula tokens.",
+       "needs": "10 tokens",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "up-wallet-2",
+       "name": "Giant's Wallet (1,000)",
+       "area": "Kakariko Village",
+       "age": "either",
+       "how": "30 Gold Skulltula tokens.",
+       "needs": "30 tokens",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "up-stick-1",
+       "name": "Deku Stick bag (20)",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Business Scrub at the far end of the bridge room (left, then left); 40 Rupees.",
+       "needs": "40 Rupees",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "up-stick-2",
+       "name": "Deku Stick bag (30)",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Wear the Skull Mask on the Forest Stage and wait for the big Scrub.",
+       "needs": "Skull Mask",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "vgcStage"
+       ]
+      },
+      {
+       "id": "up-nut-1",
+       "name": "Deku Nut bag (30)",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Bomb the boulder on the last screen before the Sacred Grove; Business Scrub inside, 40 Rupees.",
+       "needs": "Bombs, 40 Rupees",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "up-nut-2",
+       "name": "Deku Nut bag (40)",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Wear the Mask of Truth on the Forest Stage.",
+       "needs": "Mask of Truth",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "vgcStage"
+       ]
+      },
+      {
+       "id": "up-seed-1",
+       "name": "Deku Seed bag: Shooting Gallery",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "Hit all 10 targets at the Castle Town shooting gallery.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "up-seed-2",
+       "name": "Deku Seed bag: Lost Woods target",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Turn right from the entrance; stand on the platform and hit the target's centre repeatedly.",
+       "status": "verified",
+       "conflict": "3 hits in a row (Respec, Zelda Wiki, KeenGamer) vs 5 (VGC). Keep shooting if 3 doesn't pay.",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "up-bomb-1",
+       "name": "Bigger Bomb Bag (30)",
+       "area": "Goron City",
+       "age": "child",
+       "how": "Stop the rolling Goron on the middle floor with a bomb right in front of the sign.",
+       "needs": "Bombs",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "up-bomb-2",
+       "name": "Biggest Bomb Bag (40)",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "Bombchu Bowling prize (play a few times).",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "up-quiver-1",
+       "name": "Bigger Quiver (40)",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "Win the adult shooting gallery in Kakariko.",
+       "needs": "Fairy Bow",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "up-quiver-2",
+       "name": "Biggest Quiver (50)",
+       "area": "Gerudo Fortress",
+       "age": "adult",
+       "how": "Horseback Archery: score 1,400+.",
+       "needs": "Epona, Gerudo Pass",
+       "status": "verified",
+       "conflict": "1,400 (Respec, VGC, Game8, Zelda Wiki range page) vs 1,500 (Zelda Wiki's quiver table). Aim for 1,500.",
+       "src": [
+        "respec",
+        "vgcBags",
+        "gtm100"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "items-g4",
+     "title": "Strength & scales",
+     "entries": [
+      {
+       "id": "up-bracelet",
+       "name": "Goron Bracelet",
+       "area": "Goron City",
+       "age": "child",
+       "how": "Play Saria's Song to Darunia.",
+       "needs": "Saria's Song",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtm100"
+       ]
+      },
+      {
+       "id": "up-silver-gauntlets",
+       "name": "Silver Gauntlets",
+       "area": "Spirit Temple",
+       "age": "child",
+       "how": "Child half of the Spirit Temple (used as an adult).",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcGauntlets"
+       ]
+      },
+      {
+       "id": "up-golden-gauntlets",
+       "name": "Golden Gauntlets",
+       "area": "Inside Ganondorf's Castle",
+       "age": "adult",
+       "how": "Shadow trial chest inside Ganondorf's Castle.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcGauntlets"
+       ]
+      },
+      {
+       "id": "up-silver-scale",
+       "name": "Silver Scale",
+       "area": "Zora Domain",
+       "age": "child",
+       "how": "Win the diving game at the top of the waterfall (left of King Zora).",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcScales"
+       ]
+      },
+      {
+       "id": "up-golden-scale",
+       "name": "Golden Scale",
+       "area": "Lake Hylia",
+       "age": "adult",
+       "how": "Fishing Pond as an adult: catch a big fish without the Sinking Lure.",
+       "needs": "Rupees for the pond",
+       "status": "verified",
+       "conflict": "Size: 60 cm (Game8, Nintendo Life), 65 cm (Respec), 70 cm (VGC). Aim for 70+.",
+       "src": [
+        "respec",
+        "vgcScales",
+        "gtmHP"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "items-g5",
+     "title": "Quest items",
+     "entries": [
+      {
+       "id": "qs-emerald",
+       "name": "Kokiri Emerald",
+       "area": "Great Deku Tree",
+       "age": "child",
+       "how": "After Gohma.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "qs-ruby",
+       "name": "Goron Ruby",
+       "area": "Dodongo Cavern",
+       "age": "child",
+       "how": "After King Dodongo.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "qs-sapphire",
+       "name": "Zora Sapphire",
+       "area": "Lord Jabu-Jabu's Belly",
+       "age": "child",
+       "how": "After Barinade.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "qs-forest",
+       "name": "Forest Medallion",
+       "area": "Forest Temple",
+       "age": "adult",
+       "how": "After Phantom Ganon.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "qs-fire",
+       "name": "Fire Medallion",
+       "area": "Fire Temple",
+       "age": "adult",
+       "how": "After Volvagia.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "qs-water",
+       "name": "Water Medallion",
+       "area": "Water Temple",
+       "age": "adult",
+       "how": "After Morpha.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "qs-shadow",
+       "name": "Shadow Medallion",
+       "area": "Shadow Temple",
+       "age": "adult",
+       "how": "After Bongo Bongo.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "qs-spirit",
+       "name": "Spirit Medallion",
+       "area": "Spirit Temple",
+       "age": "adult",
+       "how": "After Twinrova.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "qs-light",
+       "name": "Light Medallion",
+       "area": "Temple of Time",
+       "age": "adult",
+       "how": "The sixth medallion. VGC and Gamertag both say you need all six for Ganondorf's Castle and the Light Arrows, but none of the sources say exactly when this one is given.",
+       "status": "unverified",
+       "conflict": "Where/when you receive it isn't stated by any source read, so it's marked unverified rather than filled in from the N64 game.",
+       "src": [
+        "vgcGauntlets",
+        "gtmArrows"
+       ]
+      },
+      {
+       "id": "qs-gerudo-pass",
+       "name": "Gerudo Pass",
+       "area": "Gerudo Fortress",
+       "age": "adult",
+       "how": "Free all four carpenters. (Was the Gerudo Token / Membership Card.)",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk",
+        "gtm100"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magic",
+   "title": "Magic & Great Fairies",
+   "short": "Magic",
+   "icon": "✨",
+   "intro": "Six fountains. Play Zelda's Lullaby on the Triforce mark, then donate Rupees (new in the remake).",
+   "src": [
+    "respec",
+    "gtmFairies",
+    "vgcFairies",
+    "gtmShop"
+   ],
+   "groups": [
+    {
+     "id": "magic-g1",
+     "title": "Great Fairy fountains (1,175 Rupees total)",
+     "entries": [
+      {
+       "id": "mg-meter",
+       "name": "Magic Meter",
+       "area": "Death Mountain Trail",
+       "age": "child",
+       "how": "Probably granted with Din's Fire at the summit fountain.",
+       "status": "unverified",
+       "conflict": "Only Game8 (via Gamertag) says where the basic Magic Meter comes from in the remake. Respec, VGC and Zelda Wiki don't say.",
+       "src": [
+        "gtmFairies"
+       ]
+      },
+      {
+       "id": "mg-dinsfire",
+       "name": "Din's Fire",
+       "area": "Death Mountain Trail",
+       "age": "child",
+       "how": "Bomb the cave left of the owl at the summit, play Zelda's Lullaby on the mark, donate 25 Rupees. (Swapped from N64.)",
+       "needs": "Bombs, 25 Rupees",
+       "status": "verified",
+       "tags": [
+        "changed"
+       ],
+       "src": [
+        "respec",
+        "gtmFairies",
+        "vgcFairies"
+       ]
+      },
+      {
+       "id": "mg-spin",
+       "name": "Gift of Improved Spin",
+       "area": "Hyrule Castle",
+       "age": "child",
+       "how": "Past the castle gate, hug the right wall and bomb the rock; donate 50. No longer uses magic.",
+       "needs": "Bombs, 50 Rupees",
+       "status": "verified",
+       "tags": [
+        "changed"
+       ],
+       "src": [
+        "respec",
+        "gtmFairies",
+        "vgcFairies"
+       ]
+      },
+      {
+       "id": "mg-farore",
+       "name": "Farore's Wind",
+       "area": "Zora Fountain",
+       "age": "child",
+       "how": "Bomb the wall on the small island behind Jabu-Jabu; donate 100.",
+       "needs": "Bombs, 100 Rupees",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmFairies",
+        "vgcFairies"
+       ]
+      },
+      {
+       "id": "mg-double",
+       "name": "Gift of Doubled Magic",
+       "area": "Death Mountain Crater",
+       "age": "adult",
+       "how": "Hammer the rocks blocking a cave in the crater (VGC: right of the Goron City entrance; Respec: partway up the west side); donate 200.",
+       "needs": "Megaton Hammer, 200 Rupees",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmFairies",
+        "vgcFairies"
+       ]
+      },
+      {
+       "id": "mg-nayru",
+       "name": "Nayru's Love",
+       "area": "Evil Desert Colossus",
+       "age": "adult",
+       "how": "Bomb the wall between the palm trees on your right as you enter; donate 300.",
+       "needs": "Bombs, 300 Rupees",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmFairies",
+        "vgcFairies"
+       ]
+      },
+      {
+       "id": "mg-halved",
+       "name": "Gift of Halved Damage",
+       "area": "Ganondorf's Castle",
+       "age": "adult",
+       "how": "Lift the gold pillar left of the rainbow bridge outside Ganondorf's Castle; donate 500.",
+       "needs": "Golden Gauntlets, 500 Rupees",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmFairies",
+        "vgcFairies"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "side",
+   "title": "Side Quests",
+   "short": "Quests",
+   "icon": "🗺️",
+   "intro": "Trading sequences, masks, Big Poes, Magic Beans, Skulltula rewards and minigames. Items shared with other lists stay in sync.",
+   "src": [
+    "respec",
+    "gtmTrade",
+    "gtmMasks",
+    "vgcMasks",
+    "vgcBiggoron",
+    "vgcSoil",
+    "vgcBottles",
+    "vgcGS"
+   ],
+   "groups": [
+    {
+     "id": "side-g1",
+     "title": "Child trading & the mask quest",
+     "entries": [
+      {
+       "id": "tr-egg",
+       "name": "Weird Egg",
+       "area": "Hyrule Castle",
+       "age": "child",
+       "how": "Talk to Malon by the cart outside the castle.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "tr-cucco",
+       "name": "Wake Talon with the Cucco",
+       "area": "Hyrule Castle",
+       "age": "child",
+       "how": "Let the egg hatch and use the Cucco next to sleeping Talon.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "tr-letter",
+       "name": "Zelda's Letter",
+       "area": "Hyrule Castle",
+       "age": "child",
+       "how": "From Zelda in the courtyard.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmWalk"
+       ]
+      },
+      {
+       "id": "tr-guard",
+       "name": "Show the letter to the Kakariko guard",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "At the Death Mountain gate. This opens the Happy Mask Shop.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      },
+      {
+       "id": "tr-keaton",
+       "name": "Sell the Keaton Mask",
+       "area": "Kakariko Village",
+       "age": "child",
+       "how": "Borrow from the Happy Mask Shop (daytime), sell to the Death Mountain gate guard. Pay back 10.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      },
+      {
+       "id": "tr-skull",
+       "name": "Sell the Skull Mask",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Sell to the Skull Kid (left from the entrance). Pay back 20; he only pays 10.",
+       "status": "verified",
+       "conflict": "Skull Kid pays 10 (KeenGamer, VGC) or 5 (Game8).",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      },
+      {
+       "id": "tr-spooky",
+       "name": "Sell the Spooky Mask",
+       "area": "Kakariko Graveyard",
+       "age": "child",
+       "how": "Sell to the boy in the graveyard by day. Pay back 30.",
+       "time": "day",
+       "status": "verified",
+       "conflict": "Boy pays 30 (Zelda Wiki, VGC) or 50 (Game8).",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      },
+      {
+       "id": "tr-bunny",
+       "name": "Sell the Bunny Hood",
+       "area": "Hyrule Field",
+       "age": "child",
+       "how": "Catch the Running Man (appears after Jabu-Jabu) while wearing it; he pays a 200 Gold Rupee. Pay back 50.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      },
+      {
+       "id": "tr-truth",
+       "name": "Mask of Truth",
+       "area": "Castle Town",
+       "age": "child",
+       "how": "Given after you pay off the Bunny Hood. Talks to Gossip Stones and reads people's thoughts.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      },
+      {
+       "id": "tr-goron-mask",
+       "name": "Goron Mask (borrow)",
+       "area": "Castle Town",
+       "age": "either",
+       "how": "Unlocked with the Mask of Truth; cosmetic.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      },
+      {
+       "id": "tr-zora-mask",
+       "name": "Zora Mask (borrow)",
+       "area": "Castle Town",
+       "age": "either",
+       "how": "Unlocked with the Mask of Truth; cosmetic.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      },
+      {
+       "id": "tr-gerudo-mask",
+       "name": "Gerudo Mask (borrow)",
+       "area": "Castle Town",
+       "age": "either",
+       "how": "Unlocked with the Mask of Truth; cosmetic.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmMasks",
+        "vgcMasks"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "side-g2",
+     "title": "Adult trading: Biggoron Sword",
+     "entries": [
+      {
+       "id": "tr-a-egg",
+       "name": "Pocket Egg",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "From the Cucco Lady.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-cucco",
+       "name": "Pocket Cucco wakes Talon",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "Let it hatch (play the Sun's Song a few times), then use it on Talon asleep in the central house.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-cojiro",
+       "name": "Cojiro",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "Return the Pocket Cucco to the Cucco Lady.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-mushroom",
+       "name": "Odd Mushroom",
+       "area": "Lost Woods",
+       "age": "adult",
+       "how": "Show Cojiro to the Master Craftsman's son (left from the Kokiri entrance). 4-minute timer starts; no warping.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-poultice",
+       "name": "Odd Poultice",
+       "area": "Kakariko Village",
+       "age": "adult",
+       "how": "Deliver the mushroom to Granny's Potion Shop within 4:00.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-saw",
+       "name": "Poacher's Saw",
+       "area": "Lost Woods",
+       "age": "adult",
+       "how": "Back in the Lost Woods, give the poultice to Fado.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-broken",
+       "name": "Broken Goron Sword",
+       "area": "Gerudo Valley",
+       "age": "adult",
+       "how": "Give the saw to the Master Craftsman past the broken bridge.",
+       "needs": "Epona or Longshot",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-prescription",
+       "name": "Prescription",
+       "area": "Death Mountain Trail",
+       "age": "adult",
+       "how": "Show the sword to Biggoron at the summit.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-frog",
+       "name": "Eyeball Frog",
+       "area": "Zora Domain",
+       "age": "adult",
+       "how": "Give the prescription to King Zora (thaw him first). 2:30 timer to the lab; the Zora Domain dive shortcut is allowed.",
+       "needs": "Blue Fire",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-drops",
+       "name": "Specialty Eye Drops",
+       "area": "Lake Hylia",
+       "age": "adult",
+       "how": "The lake scientist makes them; 3:30 to get back to Biggoron. Ride Epona; Longshot up the summit grates.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      },
+      {
+       "id": "tr-a-receipt",
+       "name": "Biggoron Receipt",
+       "area": "Death Mountain Trail",
+       "age": "adult",
+       "how": "Give Biggoron the drops. Wait 3 days (or play the Sun's Song repeatedly), then claim the Biggoron Sword.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "gtmTrade",
+        "vgcBiggoron"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "side-g3",
+     "title": "Big Poe hunt (adult, Hyrule Field)",
+     "entries": [
+      {
+       "id": "poe-1",
+       "name": "Big Poe #1",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-2",
+       "name": "Big Poe #2",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-3",
+       "name": "Big Poe #3",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-4",
+       "name": "Big Poe #4",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-5",
+       "name": "Big Poe #5",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-6",
+       "name": "Big Poe #6",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-7",
+       "name": "Big Poe #7",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-8",
+       "name": "Big Poe #8",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-9",
+       "name": "Big Poe #9",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "id": "poe-10",
+       "name": "Big Poe #10",
+       "area": "Hyrule Field",
+       "age": "adult",
+       "how": "Spawn points are marked by purple-glowing lanterns/fences: jump one on Epona, shoot the Poe, bottle the spirit, sell at the Poe shop (30 Rupees each).",
+       "needs": "Epona, Fairy Bow, bottle",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      },
+      {
+       "ref": "bt-poe"
+      },
+      {
+       "id": "sq-poe-gold",
+       "name": "Sell all 10 Big Poes",
+       "area": "Castle Town",
+       "age": "adult",
+       "how": "Selling the full ten earns a 200-Rupee Gold Rupee.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcBottles",
+        "gtmChanges"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "side-g4",
+     "title": "Magic Beans (plant as child, ride as adult)",
+     "entries": [
+      {
+       "ref": "it-beans"
+      },
+      {
+       "id": "bean-zr",
+       "name": "Plant: Zora River",
+       "area": "Zora River",
+       "age": "child",
+       "how": "Soft soil next to the bean seller.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-kf",
+       "name": "Plant: Kokiri Forest",
+       "area": "Kokiri Forest",
+       "age": "child",
+       "how": "Soft soil behind the shop (adult ride = Rupees).",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-lw1",
+       "name": "Plant: Lost Woods bridge room",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "Left, then through the Skull Kid room to the bridge room.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-lw2",
+       "name": "Plant: Lost Woods scrub meadow",
+       "area": "Lost Woods",
+       "age": "child",
+       "how": "The Forest Stage meadow (R, L, R, L, L).",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-gy",
+       "name": "Plant: Kakariko Graveyard",
+       "area": "Kakariko Graveyard",
+       "age": "child",
+       "how": "Upper-left, near the tree.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-dmt",
+       "name": "Plant: Dodongo Cavern entrance",
+       "area": "Death Mountain Trail",
+       "age": "child",
+       "how": "Soft soil in the cave mouth.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-lh",
+       "name": "Plant: Lakeside Laboratory",
+       "area": "Lake Hylia",
+       "age": "child",
+       "how": "Next to the lab.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-gv",
+       "name": "Plant: Gerudo Valley cow ledge",
+       "area": "Gerudo Valley",
+       "age": "child",
+       "how": "Glide down with a Cucco.",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-dmc",
+       "name": "Plant: Death Mountain Crater",
+       "area": "Death Mountain Crater",
+       "age": "child",
+       "how": "Warp in with the Bolero of Fire; be quick.",
+       "needs": "Bolero of Fire",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      },
+      {
+       "id": "bean-edc",
+       "name": "Plant: Evil Desert Colossus",
+       "area": "Evil Desert Colossus",
+       "age": "child",
+       "how": "Left of the Spirit Temple; warp with the Requiem.",
+       "needs": "Requiem of Spirit",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcSoil"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "side-g5",
+     "title": "Skulltula House rewards (Kakariko)",
+     "entries": [
+      {
+       "ref": "up-wallet-1"
+      },
+      {
+       "id": "sk-20",
+       "name": "20 tokens: Echo Gem",
+       "area": "Kakariko Village",
+       "age": "either",
+       "how": "NEW: replaces the Stone of Agony. Equip it and it flashes near Gold Skulltulas.",
+       "needs": "20 tokens",
+       "status": "verified",
+       "tags": [
+        "new"
+       ],
+       "src": [
+        "respec",
+        "vgcGS",
+        "gtmChanges"
+       ]
+      },
+      {
+       "ref": "up-wallet-2"
+      },
+      {
+       "id": "sk-40",
+       "name": "40 tokens: 20 Bombchus",
+       "area": "Kakariko Village",
+       "age": "either",
+       "how": "Now 20 Bombchus (was 10).",
+       "needs": "40 tokens",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcGS",
+        "gtm100"
+       ]
+      },
+      {
+       "ref": "hp-kak-50"
+      },
+      {
+       "id": "sk-100",
+       "name": "100 tokens: 200 Rupees (repeatable)",
+       "area": "Kakariko Village",
+       "age": "either",
+       "how": "Talk to him again any time for another 200.",
+       "needs": "100 tokens",
+       "status": "verified",
+       "src": [
+        "respec",
+        "vgcGS",
+        "gtm100"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "side-g6",
+     "title": "Other side quests & minigames",
+     "entries": [
+      {
+       "id": "sq-epona",
+       "name": "Win Epona from Ingo",
+       "area": "Lon Lon Ranch",
+       "age": "adult",
+       "how": "Pay to ride, call the young horse with Epona's Song, beat Ingo's race twice.",
+       "needs": "Epona's Song",
+       "status": "verified",
+       "conflict": "Gamertag (Zelda Wiki): you can now leave without jumping the fence; Respec jumps it.",
+       "src": [
+        "respec",
+        "gtmSongs",
+        "gtmDungeons"
+       ]
+      },
+      {
+       "ref": "song-scarecrow"
+      },
+      {
+       "ref": "hp-ct-dog"
+      },
+      {
+       "ref": "hp-gy-dig"
+      },
+      {
+       "ref": "hp-gy-race"
+      },
+      {
+       "ref": "hp-lh-fish"
+      },
+      {
+       "ref": "hp-ct-chest"
+      },
+      {
+       "ref": "hp-ct-bowling"
+      },
+      {
+       "ref": "hp-gf-archery"
+      },
+      {
+       "ref": "hp-zr-frogs-game"
+      },
+      {
+       "ref": "hp-lw-skullkids"
+      },
+      {
+       "id": "sq-proving",
+       "name": "Clear the Gerudo Proving Grounds",
+       "area": "Gerudo Proving Grounds",
+       "age": "adult",
+       "how": "30 Rupees per try. 9 Small Keys; the central chest holds the Ice Arrows.",
+       "needs": "Gerudo Pass, Hammer, Hookshot, Lenses, Iron Boots, Zora Tunic, Song of Time",
+       "status": "verified",
+       "conflict": "Zelda Wiki says re-entry is free after a clear; VGC and Nintendo Life say you pay every time.",
+       "src": [
+        "respec",
+        "gtmArrows",
+        "vgcArrows"
+       ]
+      },
+      {
+       "id": "sq-cow",
+       "name": "Obstacle course: cow for Link's house",
+       "area": "Lon Lon Ranch",
+       "age": "adult",
+       "how": "After Talon is back, beat Malon's obstacle course in under 40 seconds; a cow appears in Link's house.",
+       "needs": "Epona",
+       "status": "unverified",
+       "conflict": "Only Respec mentions this in the remake.",
+       "src": [
+        "respec"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new",
+   "title": "New in the Remake",
+   "short": "New",
+   "icon": "🆕",
+   "intro": "Everything the Switch 2 version added, moved or changed that affects 100%.",
+   "src": [
+    "gtmChanges",
+    "gtm100",
+    "gtmHoFF",
+    "gtmSwitch2",
+    "respec",
+    "vgcGS"
+   ],
+   "groups": [
+    {
+     "id": "new-g1",
+     "title": "New or moved collectibles",
+     "entries": [
+      {
+       "ref": "sk-20"
+      },
+      {
+       "ref": "bt-potion"
+      },
+      {
+       "ref": "hp-dmc-scrub"
+      },
+      {
+       "ref": "hp-hf-scrub"
+      },
+      {
+       "ref": "hp-hf-chest"
+      },
+      {
+       "ref": "bt-poe"
+      },
+      {
+       "info": true,
+       "name": "Ice Cavern Piece of Heart removed",
+       "how": "The N64 Ice Cavern piece is gone (Respec, Game8, Nintendo Life). The new Crater Scrub keeps the total at 36.",
+       "src": [
+        "respec",
+        "gtmHP"
+       ],
+       "tags": [
+        "changed"
+       ],
+       "conflict": "Zelda Wiki's Ice Cavern infobox still lists a Piece of Heart (and two, not three, in Death Mountain Crater). Respec, Game8 and Nintendo Life all say there is none in the Ice Cavern."
+      },
+      {
+       "info": true,
+       "name": "Some Gold Skulltulas moved",
+       "how": "Game8 and VGC say several Gold Skulltulas moved, some to new areas, but no source lists which. Use the remake list in this app, not an N64 list. The map shows a per-area Skulltula count.",
+       "src": [
+        "vgcGS",
+        "gtmGS"
+       ],
+       "tags": [
+        "changed"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "new-g2",
+     "title": "Hall of Fallen Foes (sleep in a green-blanket bed after the Forest Temple)",
+     "entries": [
+      {
+       "id": "hoff-stones",
+       "name": "Trial of the Spiritual Stones",
+       "area": "Hall of Fallen Foes",
+       "age": "either",
+       "how": "Gauntlet: Gohma, King Dodongo, Barinade.",
+       "status": "verified",
+       "conflict": "Zelda Wiki and Game8 (via Gamertag) list 3 gauntlets. Respec describes 2 boss rushes (one child, one adult), each putting a trophy in Link's house.",
+       "tags": [
+        "new"
+       ],
+       "src": [
+        "gtm100",
+        "respec"
+       ]
+      },
+      {
+       "id": "hoff-sages",
+       "name": "Trial of the Five Sages",
+       "area": "Hall of Fallen Foes",
+       "age": "adult",
+       "how": "Gauntlet: Phantom Ganon, Volvagia, Morpha, Bongo Bongo, Twinrova.",
+       "status": "verified",
+       "conflict": "See Trial of the Spiritual Stones: gauntlet count disputed (3 vs 2).",
+       "tags": [
+        "new"
+       ],
+       "src": [
+        "gtm100",
+        "respec"
+       ]
+      },
+      {
+       "id": "hoff-hero",
+       "name": "Trial of the Hero of Time",
+       "area": "Hall of Fallen Foes",
+       "age": "adult",
+       "how": "Gauntlet: all eight bosses, then Ganondorf and Ganon.",
+       "status": "unverified",
+       "conflict": "Only Zelda Wiki/Game8 (via Gamertag) list this third gauntlet; Respec mentions only two rushes.",
+       "tags": [
+        "new"
+       ],
+       "src": [
+        "gtm100"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "new-g3",
+     "title": "Coming later / not countable",
+     "entries": [
+      {
+       "id": "amiibo-link",
+       "name": "Young Link amiibo mask",
+       "area": "Castle Town",
+       "age": "either",
+       "how": "Retro-style mask unlocked by the Young Link amiibo. Not available until 2027.",
+       "status": "verified",
+       "tags": [
+        "new"
+       ],
+       "count": false,
+       "src": [
+        "gtm100",
+        "gtmMasks"
+       ]
+      },
+      {
+       "id": "amiibo-zelda",
+       "name": "Young Zelda amiibo mask",
+       "area": "Castle Town",
+       "age": "either",
+       "how": "Retro-style mask unlocked by the Young Zelda amiibo. Not available until 2027.",
+       "status": "verified",
+       "tags": [
+        "new"
+       ],
+       "count": false,
+       "src": [
+        "gtm100",
+        "gtmMasks"
+       ]
+      },
+      {
+       "info": true,
+       "name": "Fairy Thoughts",
+       "how": "New hint spots Navi reads; play a song to one for an item or hearts. One holds the password for the moved Business Scrub piece. No total is documented.",
+       "src": [
+        "gtmChanges",
+        "respec"
+       ],
+       "tags": [
+        "new"
+       ]
+      },
+      {
+       "info": true,
+       "name": "Visible grottos & Pierre spots",
+       "how": "Bomb grottos show as cracked floor; Song of Storms grottos have a spinning pinwheel plant; Scarecrow Song spots have swirling straw.",
+       "src": [
+        "gtmChanges",
+        "vgcScarecrow",
+        "gtmSongs"
+       ],
+       "tags": [
+        "new"
+       ]
+      },
+      {
+       "info": true,
+       "name": "Silver Rupees → silver gems",
+       "how": "Puzzle Silver Rupees are replaced by gems that slot into the door lock.",
+       "src": [
+        "gtmChanges",
+        "respec"
+       ],
+       "tags": [
+        "changed"
+       ]
+      },
+      {
+       "info": true,
+       "name": "Bigger wallets, pricier shops",
+       "how": "Wallets hold 200 / 500 / 1,000. Great Fairies now ask for donations; Goron and Zora Tunics cost 600 in shops.",
+       "src": [
+        "gtmChanges",
+        "gtmShop",
+        "respec"
+       ],
+       "tags": [
+        "changed"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
